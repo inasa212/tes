@@ -109,19 +109,40 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8?app_type=web&userid=lit
 
 ====================================BIOSKOP KAUMLOWO=======================================
 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg" group-title="BIOSKOP IPRIME", 7 DOGS (2026)
+https://video-downloads.googleusercontent.com/ADGPM2nJHiEf2y_Cadz3C71_PgifkX0VrPI-BtdujUuT9H3p-Hp4n4gBFVL6oUiwgxDeYH6cmAoevwFRK1Gi27piZKM27rs4l8tfRpaFU-sbg3tc8lHx9IdpzlEgkLFkwT5QE6dZQ7rF7zAOlDwJEzOsszibrjPAO5RVSFheefublS0bum-x4GRxP00fmwsXOXtnuWbfUjV_3qpHlLt-PQRiyG-4JzlhdR4QyUNLgh8CXTqiR6yigVHodnhoqCPtFTjv4yIHEkv3xVN-P2FW37n3JGmRWYDXse1XiN-SrK6HJIviHzhTWFpm1C5GdAd3buECQuac9mKpDtNMPl61BluahXC_BvK00AD76tjuJX4s1YJDB0vJ3UcvuGg_TzsEtGbV4pXab5t7F1XZCQlapeqJEAvHyS6mp2BF6gInFaFBJueG8Wbvwn5HwKrdAogezyf3TwJGcJ_2BimUWBNtuA5nWaqFnsxp7MtLjaI5r2oxvWsulKdzdC4ua2PheJHjlq6WZlH7dwMAbJx0VoNYUUNeIzkTZicotdvTnkUQD_l972BLJmsBLG5F-E1OIATr2r1iiVXJe3FtQKnHEM8hRZ6mlUQmWGThr8OQ8l1e8iTrHR96Ad4iaHmJbxJXuYE-Y6zUAyFklzVp6Ev5BkD1rvdqp1djfyPJIk4Y9WBW_JjX5VNNRBES7Q_oKvls6STvO9F6R2K2KWLokpDcOziyLrA7sFkockRKvQUDSOhSbbgTNQkwgfNkmDdT6lOWGK6kEKZ2X17utlv3FuYJ8FYfI6d4AR5FC5b8ipm8AjAVR9pRuYVGOfb6KkFemlQcRhRhA4if2-OUdYfWONU93EkYy7Yy3r0IMv3d0XoZNQlvsWGyS_rqwEy8lalhiNORcWMQITMgsowr4DdCQtn9PmAvkCgpNfnPhFIM-xeroj_uUqUCYrdh7NASupkhE485ym4FJKK6BlhA6Gq7o7GI90vMTK9kvdhWciCPvW0c8KfGab3yzYksPdTGBKm353jigocpnqdGIOazdrU3eMNILkh9kdts3OIU_GRg0-jLuaJeCjXrwavBD0Lm3Q15oT_qWU3K1cyALJkeVuQAdflm5lbzgolAbL8Qo6yjIhFHMonxHMed8daqdcCGuzd9zTn42SOrJBbmA-y3r2Cuff8kJ7pPdqOeZrn8_WJzGRrEgJXT6YnEVUozizxfzT9hu0ycMPARsh_N0_e2evX2Zn7q6QWGRz9qUacPlwE6Rg
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg" group-title="BIOSKOP IPRIME", The Mongoose (2026)
+2026https://pixeldrain.com/api/file/UpXG6U2H?download
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/iScgvOU394qGoKfJCiX35LaNn8G.jpg" group-title="BIOSKOP IPRIME", Written In Blood (2026)
+https://pixeldrain.com/api/file/W7DtNwHL?download
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/aoODDt9kwu8e0EivSpPYkjCYZrS.jpg" group-title="BIOSKOP IPRIME", Killhouse (2026)
+https://pixeldrain.com/api/file/kvDhsKdp?download
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" group-title="BIOSKOP IPRIME", The Odyssey (2026)
+https://pixeldrain.com/api/file/fyXgFWKH?download
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/1n37BJchWHLiSYQkuFxe5KjB951.jpg" group-title="BIOSKOP IPRIME", Hope (2026)
+https://pixeldrain.com/api/file/6FFi1qaU?download
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/yopXjun3ICFfJci2ukcEzceZjUs.jpg" group-title="BIOSKOP IPRIME", The Fix (2026)
+https://pixeldrain.com/api/file/B2dXFjGe?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg" group-title="BIOSKOP IPRIME", Spider-Man- Brand New Day (2026)
+https://pixeldrain.com/api/file/3UyA1Nu7?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/pu2VxGlpGwffOx292w18b1tv96j.jpg" group-title="BIOSKOP IPRIME", Mutiny (2026)
+https://pixeldrain.com/api/file/qCnz9YwE?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg" group-title="BIOSKOP IPRIME", Supergirl (2026)
+https://pixeldrain.com/api/file/Mdffp7rt?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg" group-title="BIOSKOP IPRIME", The Mandalorian and Grogu (2026)
+https://video-downloads.googleusercontent.com/ADGPM2lNXYQZCaxAfGsIli3uY3gt96iRBxTa1QRo8F_vOaDuyYimHXcHrsKcHtUCqOMke479rVob24LcDdTXQV2Viyb29eyUZrjp5wCc9U6XJLMsaIykUXI84R_L8ZLNQpfdqTzAPynnhrliouNX1uqKR-Isn_0LWLMwwL23eMtK9d7DlU_Wf_PBn1GxlO5z0q3tZvELt1VO0zyaqY11ycR9X0YD45pNwIatJkuvi2IUPSc8qxvzsHvilWHwiWCTXQY4ghqMqgbFGHMIJCIVAVhB5-A4Rx_-9fEqtBowf7K8E3rJ8VyVQBq7i6LH3X4u_jfKNhwtK5OcoPOwW14F091-XwVNQGIU0egV38ZNyAyNjPZyWRmDzL4xpNNEa9OuhnCITyHVZvvv7GY7Pq3tBa6q01dvEok_ySEY0W8CA2UYDHwbTpq2AZis966EYsThDuHBMdjpWH7d_WT4yDVahuHAsb4JVFXFrEdnzzhKro9OI7pSuUuTN1o7uac5NmOtgNHIiYoVWJpY-pXlF8z0mCn7-h8QTIMAN5Ff46N8_rM-zomdDaETZe_PPw2ntUROkEtSQtMdAIG4mf7u1ysvb5VJuijbf7sTVXwx9e9nXsagSQLNKPF-1AsyjBDQpBzkY7bOberarLXPv0rZecvCgq9-uElmPIvHzKmhNq2iTGmAlZPZbxQCgjqSU_vFi9IdaQT9YlgBXVzITNtnD--peTzH8ERX_NWIg12hh_QT0iEI5LYWfuff0kr_Bg_s31XaTH3jWrVFGI3FIFvorUZn2f036nsjkHkrBHHngFMdL47DeFBy3NsI9iCNP9rwtZ6rSQzTUSHMn9Fta7n51Ikfa2aSrfVrrpjW7celIyV1FP3pKDWO6-EQxANFWQk_ncF16IljadKkm7vFSsx7c2z1K0B4U2vgbLn7eZclaRtlfCyvbvDI0VGPQLCSapjkxDm-AehJHFQl4Ey2EFb-p0hCUpwhn0yaCt4-ENpGaNCBjMyy4AfPNVY_xJFo3IBOeLFj1GFJRuMHs6iglzKc8Sah4WxM6uRJ_c11rPDRAthUXD6X06WeYsS3cJy_v5iPqxkTA9wZDhJM0XSG5UqoQdoBxvvKFhcDsVEwHnRzQPC7lS4WGGB0AilfUaAIgSV9UAsTSwmLA0StqDRsCIZ-v0LECYg4GNcquQ9iV3TpMxRgx-1I4vLRJ6VtdCCS1oc3GpMeia4i6dv0zGuj-Drd-qRty_miT_Mhp79pUA
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg" group-title="BIOSKOP IPRIME", The Punisher- One Last Kill (2026)
+https://pixeldrain.com/api/file/4fJJXX46?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg" group-title="BIOSKOP IPRIME", Citizen Vigilante (2026)
+https://pixeldrain.com/api/file/RQBMcW7q?download
+
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
@@ -205,6 +226,26 @@ https://pixeldrain.com/api/file/jRzcPB2X?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/5iQT4xVcc8MokEVvYlruTSkOFfb.jpg" group-title="IPRIME BIOSKOP INDO", Danur The Last Chapter 2026
 https://pixeldrain.com/api/file/9BhaTisD?download
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/4DeSEKQqraTR10zYAkbQuRazagF.jpg" group-title="IPRIME BIOSKOP INDO", Suzzanna -Santet Dosa di Atas Dosa 2026
+Nonton film sub Indo
+https://pixeldrain.com/api/file/szRsLWWi?download
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg" group-title="IPRIME BIOSKOP INDO", The Furious-joe taslim-yayan (2026)
+https://pixeldrain.com/api/file/5a4ZwjGr?download
+
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+
+
+
+
+
+
+
+
+
 
