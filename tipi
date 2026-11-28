@@ -15,576 +15,168 @@ EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFz
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",UPDATE 06 JUNI 2026
 
 
-#EXTINF:-1 tvg-id="Indosiar.id" tvg-url="https://bit.ly/IndonesiaEpg" tvg-logo="https://raw.githubusercontent.com/iplist-dev/Ch/refs/heads/main/indosiar.png" group-title="INDONESIA IPTV 🇮🇩",Indosiar (LIVE BOLA SILAHKAN BUKA RBTV)
-#http://filex.me:8080/akkvdGtMUWkvVnMvaWx3V2hXa2NaZ0x0ZXFPbysvMVBvYjc1eXFMemc1a3UxOWR6NmYxUTllMi80N1IzM2tGWQ
+#EXTINF:-1 group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://imgur.com/mQIP4Jg.png" tvg-id="" http-user-agent="Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36" http-referrer="https://m.vidio.com/" referrer="https://m.vidio.com/",SIN PO TV
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36"
+https://vidio123.mikrofast.web.id/vidio/19046/index.mpd
+#EXTINF:-1 group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://imgur.com/tsNX3Ty.png" tvg-id="Indosiar.id" http-user-agent="Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36" http-referrer="https://m.vidio.com/" referrer="https://m.vidio.com/",INDOSIAR HD
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36"
+https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+#EXTINF:-1 group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://imgur.com/0VLtsFV.png" tvg-id="" http-user-agent="Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36" http-referrer="https://m.vidio.com/" referrer="https://m.vidio.com/",SCTV HD
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
+#EXTVLCOPT:http-origin=https://m.vidio.com
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36"
+https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 
-#EXTINF:-1 tvg-id="Indosiar.id" tvg-name="" tvg-logo="https://mimipipi22.github.io/logo/nasional/indosiar.jpg" group-title="INDONESIA IPTV 🇮🇩",INDOSIAR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36
+#EXTINF:-1 tvg-id="RCTI.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/9c-sEWp6Du7DoWDn56cjma0gMpY=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/665/337c4d.png" group-title="INDONESIA IPTV 🇮🇩",RCTI (R+)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
+
+#EXTINF:-1 tvg-id="MNCTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/H-nyot3OCOIHY7qtKmguKyIUeBw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/870/ca65b5.png" group-title="INDONESIA IPTV 🇮🇩",MNC TV (R+)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
+
+#EXTINF:-1 tvg-id="GTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/6uEQ8IC06gH6XiMTVHtlRr1HAOE=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/778/810229.png" group-title="INDONESIA IPTV 🇮🇩",Global TV (R+)
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
+
+#EXTINF:-1 tvg-id="TransTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/__j35q7LPpcS2EgkR7v8GpE4USQ=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/733/ecaa60.png" group-title="INDONESIA IPTV 🇮🇩",TransTV
+#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
+#EXTVLCOPT:http-origin=https://20.detik.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Trans7.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/-MEB2a6J4sB6SvBDimCb7JYP6WY=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/734/131514.png" group-title="INDONESIA IPTV 🇮🇩",Trans7 HD
+#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
+#EXTVLCOPT:http-origin=https://20.detik.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+
+EXTINF:-1 tvg-id="MDTV.id@HD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/LCZH_yEBnTYEQzrU1pB7w7ev-Bw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/875/325605.png" group-title="INDONESIA IPTV 🇮🇩",MDTV (Vision+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6a8b65c83036329e7185b9cd8cbdee29:0eb2beb5633f8e35cafab45af3d21de0
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=23&type=drm&token=KITKATTV
+https://d3b0v7fggu5zwm.cloudfront.net/out/v1/3aefa03d32954b678e5faab6daa04b58/index.mpd
 
-
-#EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/RCTI.png" group-title="INDONESIA IPTV 🇮🇩", RCTI
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTINF:-1 tvg-id="iNews.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/BmeGg2IWkB_FAVPDviCk8gP8qcw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/5409/c40666.png" group-title="INDONESIA IPTV 🇮🇩",iNews (R+)
 #EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
 
+#EXTINF:-1 tvg-id="KompasTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/Pf8yLSfHEUZeRI9tUzLDR2U8Zow=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/874/042ca3.png" group-title="INDONESIA IPTV 🇮🇩",KompasTV (DensTV)
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206|user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+#EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206","user-agent":"Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206"}
+https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/RCTI.png" group-title="INDONESIA IPTV 🇮🇩",RCTI R+
+#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png?v=10.15.2" group-title="INDONESIA IPTV 🇮🇩",CNN Indonesia
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:contentlookup=false
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#https://rpluz.ben45mcc.workers.dev/index.m3u8?ch=rcti
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://video.detik.com/
+https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
 
-#EXTINF:-1 tvg-id="SCTV.id" tvg-name="" tvg-logo="https://raw.githubusercontent.com/eepunx/logo/main/SCTV-1.png" group-title="INDONESIA IPTV 🇮🇩",SCTV 
-http://filex.me:8080/akkvdGtMUWkvVnMvaWx3V2hXa2NacE9Ra0g0dTlhc29keDE1OHU4Vm0zV3MvcU5CUjJCSWZTR1FJRnF2VXEyQQ
-
-#EXTVLCOPT:http-referrer=https://www.indihometv.com/
-#EXTVLCOPT:http-user-agent=IndiHomeTV/8.7.12 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-#EXTINF:-1 tvg-id="Sindo.News.TV.id" tvg-name="" tvg-logo="https://mimipipi22.github.io/logo/nasional/sindonews.jpg" group-title="INDONESIA IPTV 🇮🇩",SINDONEWS
-
-
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=036e85de0bb448eeb21d39ab300da48e:4c6f9b15dfab2a169b2b78a498c4d77d
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyYpb0Tb6OfPD-V3OmIT7pP6YagnFL2xRrig&s" group-title="INDONESIA IPTV 🇮🇩", GTV
-
-
+#EXTINF:-1 tvg-id="CNBCIndonesia.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://upload.wikimedia.org/wikipedia/id/3/35/CNBC_Indonesia.png" group-title="INDONESIA IPTV 🇮🇩",CNBC Indonesia (ChannelFeed)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:contentlookup=false
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyYpb0Tb6OfPD-V3OmIT7pP6YagnFL2xRrig&s" group-title="INDONESIA IPTV 🇮🇩", GTV R+
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#https://rpluz.ben45mcc.workers.dev/index.m3u8?ch=gtv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://video.detik.com/
+https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
 
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:contentlookup=false
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQN5reR_YAbbtGqawoaCyr1EMcDnthW8l2D3w&s" group-title="INDONESIA IPTV 🇮🇩", MNCTV R+
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#https://rpluz.ben45mcc.workers.dev/index.m3u8?ch=mnctv
+#EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/0r_rhIVANc6dsGvQ76616ZSqF04=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/6482/e83fcf.png" group-title="INDONESIA IPTV 🇮🇩",DAAI TV
+https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cNj0zNL.png" group-title="INDONESIA IPTV 🇮🇩", iNews
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:contentlookup=false
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#https://rpluz.ben45mcc.workers.dev/index.m3u8?ch=inews
+#EXTINF:-1 tvg-id="RajawaliTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/cStgoV5oqj2Om_6NMOzK0AFY-sg=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/1561/665aea.png" group-title="INDONESIA IPTV 🇮🇩",RTV
+https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 
-#EXTINF:-1 tvg-id="24" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTUvjGJuQr4iX_T6xiHIKNQmxNy_Sl4Tc8Ns7qgp6SxRr3xCh1aTiS-H0gPLsLTFQMAGGrdse86IuX1VPhdu5scP4c5GFh0AmE9CD3vUlz5DlVM6-Kl3OSM_c8YON3NFnYLKCjE0JNHZeirShyVVjX9bmdRRU2eDUoKZ6s942Mwk8ZUJQVqVbfLIKgmq2S/s700/SINDO%20NEWS%20TV.png" group-title="INDONESIA IPTV 🇮🇩",SINDONEWS
-#https://cdn10jtedge.indihometv.com/atm/DASH/mncnews/manifest.mpd
-
-#EXTINF:-1 tvg-id="Trans 7.id"  tvg-logo="https://i.ibb.co.com/V37y7jf/trans7.png" group-title="INDONESIA IPTV 🇮🇩", TRANS 7 🇮🇩
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#https://video.detik.com/trans7/smil:trans7.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Trans TV.id" tvg-logo="https://i.ibb.co.com/k3S01Fh/transtv.png" group-title="INDONESIA IPTV 🇮🇩", TRANS TV 🇮🇩
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#https://video.detik.com/transtv/smil:transtv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TransTV.id" tvg-name="" tvg-logo="https://mimipipi22.github.io/logo/nasional/transtv.jpg" group-title="INDONESIA IPTV 🇮🇩",TRANS TV
-http://gvisiontv.channell.my.id/ch/id/transtv.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/MDTV_logo.svg/512px-MDTV_logo.svg.png" group-title="INDONESIA IPTV 🇮🇩", MDTV
-
-
-#EXTINF:-1 tvg-country"ID" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/320px-TVRILogo2019.svg.png" group-title="INDONESIA IPTV 🇮🇩",TVRI Nasional
-https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RJ31qhO.png" group-title="INDONESIA IPTV 🇮🇩", ANTV
-http://filex.me:8080/akkvdGtMUWkvVnMvaWx3V2hXa2NaaFlGWmxCbzV1aCsvOHZXbm5XZGdjQTdOTDRMMEJJWUhlRFVsUHl6OU5RLw
-
-#EXTINF:-1 tvg-id="Nusantara TV.id" tvg-logo="https://i.ibb.co.com/dJrj97X/nusantaratv.png" group-title="INDONESIA IPTV 🇮🇩", NUSANTARA TV 🇮🇩
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/138.0 
+#EXTINF:-1 tvg-id="NusantaraTV.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/npPL9VlWMJ5owmeupR7ucPjdGl4=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/7432/bfecbc.png" group-title="INDONESIA IPTV 🇮🇩",Nusantara TV (ChannelFeed)
 https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Kompas TV.id"  tvg-logo="https://i.ibb.co.com/MR6fmDw/kompastv.png" group-title="INDONESIA IPTV 🇮🇩", KOMPAS TV 🇮🇩
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-https://cdnbal1.indihometv.com/atm/DASH/KOMPAS_TV/KOMPAS_TV.mpd
+#EXTINF:-1 tvg-id="TVRI.id@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tvri.png",TVRI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8?app_type=web&userid=lite&chname=TVRI
 
-#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-#EXTVLCOPT:http-referrer=http://dens.tv
-#EXTINF:-1 tvg-logo="https://iili.io/JV3xZtS.png" group-title="INDONESIA IPTV 🇮🇩", Metro TV 🔵
-http://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8?app_type\u003dweb\u0026userid\u003dlite\u0026chname\u003dMetro_TV
-#EXTINF:-1 tvg-id="Metro TV" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://iili.io/JV3xZtS.png" group-title="INDONESIA IPTV 🇮🇩",METRO TV
-https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
-
-#EXTVLCOPT:http-referrer=http://www.dens.tv/ 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36 
-#EXTINF:-1 tvg-logo="https://iili.io/JV3xDo7.png" group-title="INDONESIA IPTV 🇮🇩", TVOne 🔵
-http://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
-#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/964/49964-SNAPSHOT-l.png" group-title="INDONESIA IPTV 🇮🇩", RTV
-http://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8?app_type\u003dweb\u0026amp;jmnuserid\u003dlite\u0026amp;chname\u003dRTV
-
-#EXTINF:-1 group-title="INDONESIA IPTV 🇮🇩" tvg-id="vtv.id" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/VTV_Indonesia_red.png",VTV
-#EXTVLCOPT:http-user-agent=YouTV/1.5.6-prod.release (Linux;Android 7.1.1) ExoPlayerLib/2.12.3
-https://flv.intechmedia.net/live/ch107.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/3/35/CNBC_Indonesia.png" tvg-url="https://bit.ly/JejeVisionEPG" group-title="INDONESIA IPTV 🇮🇩",CNBC Indonesia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
-https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/Logo-CNN-Indonesia-Peta-Indonesia.jpg?v=8.3.1" group-title="INDONESIA IPTV 🇮🇩" x-source="Apple TV update" tvg-id="CNN Indonesia.id" group-logo="https://i.ibb.co.com/QKWdQvk/rounded-in-photoretrica-1.png" , CNN INDONESIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
-https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/chunklist_w528835010_b384000_sleng.m3u8
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0de1f882d278465abdba73a8b4cb2bda:7061f5e1115d6ef504726c3faa8bf146
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://mimipipi22.github.io/logo/nasional/hanacaraka.jpg" group-title="INDONESIA IPTV 🇮🇩",HANACARAKA TV
-
-#EXTINF:-1 tvg-id="BTV.id" tvg-logo="https://i.ibb.co.com/cvMwpyd/btv.png" group-title="INDONESIA IPTV 🇮🇩", BTV 🇮🇩
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=47d8c564b0eb4d6ba83f7b155c827024:098f10e1734d00c0177bae1236db60fc
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/3112ca4fbc2642e79ecaf9b2b0999e07/index.mpd
-
-#EXTINF:-1 tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/moji.png" group-title="INDONESIA IPTV 🇮🇩",Moji dig
-http://line.crystalott.net/MVQIT3BOBS/LQPDWSNYNZ/1179175#.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.kibrispdr.org/data/981/tribunnews-logo-png-5.jpg" group-title="INDONESIA IPTV 🇮🇩",TRIBUN NEWS
-http://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID.m3u8
-
-#EXTVLCOPT:http-referrer=https://www.dens.tv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-logo="https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png" group-title="INDONESIA IPTV 🇮🇩" tvg-id="Channel Jowo.id" tvg-name="Channel Jowo.id", Channel Jowo
-http://khano.nng.cloudns.us/live/m3u8/id/1de333734b1b7e0.m3u8
-
-EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-#EXTINF:-1 tvg-id="DAAITV.id" tvg-name="DAAI TV" tvg-logo="https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501817_tvchannels_v1.jpg" group-title="INDONESIA IPTV 🇮🇩", DAAITV
-http://gvisiontv.channell.my.id/ch/id/daai.m3u8
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
-#EXTINF:-1 tvg-id="dutaTV" tvg-name="duta TV" tvg-logo="https://iili.io/JbtoJyl.png" group-title="INDONESIA IPTV 🇮🇩", Duta TV
-https://dutatv.siar.us/dutatv/live/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://mimipipi22.github.io/logo/nasional/bntv.jpg" group-title="INDONESIA IPTV 🇮🇩",BN TV (FLV)
-https://flv.intechmedia.net/live/ch112.m3u8|User-Agent=Mozilla/5.0
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aKmRvdb.png" group-title="INDONESIA IPTV 🇮🇩",GARUDA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://hgmtv.com:2020/hls/garudatvlivestreaming/garudatvlivestreaming.m3u8
-
-#EXTINF:-1 tvg-logo="http://wsrv.nl/?url\u003dhttp://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_tv9.png" group-title="INDONESIA IPTV 🇮🇩",TV9 NU
-http://5bf7b725107e5.streamlock.net/tv9/tv9/chunklist_w180392404.m3u8
-
-#EXTINF:-1 tvg-logo="https://lingkartv.com/assets/img/logo-square.png" group-title="INDONESIA IPTV 🇮🇩",LINGKARTV 
-https://lingkartv.my.id/hls/lingkartv.m3u8
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/thumb/8/81/Logo_MQTV.png/1200px-Logo_MQTV.png" group-title="INDONESIA IPTV 🇮🇩",MQTV
-#EXTVLCOPT:http-referrer=http://tv.garden/
-http://5bf7b725107e5.streamlock.net/mqtv/mqtv/chunklist_w107392989.m3u8
-
-#EXTINF:-1 tvg-logo="https://stream.staratv.id/logo/external" group-title="INDONESIA IPTV 🇮🇩", STARA TV Malang
-#EXTVLCOPT:http-referrer=https://tv.garden/
-
-#EXTINF:-1 tvg-logo="https://stream.staratv.id/logo/external" group-title="INDONESIA IPTV 🇮🇩", STARA TV Parahyangan
-#EXTVLCOPT:http-referrer=https://tv.garden/
-https://parahyangan.staratv.id/hls/0/stream.m3u8
-#EXTINF:-1 tvg-logo="https://stream.staratv.id/logo/external" group-title="INDONESIA IPTV 🇮🇩", STARA TV Majalengka
-#EXTVLCOPT:http-referrer=https://tv.garden/
-https://stream.staratv.id/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://iili.io/d0UXGiG.md.png" group-title="INDONESIA IPTV 🇮🇩", CarubanTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
-https://stream.carubantv.id/hls/1/stream.m3u8?cachebust=9cd08107
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR82bK_j7d_4RK4bU4lV6lbtk1666Y4HplBRBo58FWz4A&s" group-title="INDONESIA IPTV 🇮🇩", ANANDA CHANNEL
-https://vodcdn.bamboo-cloud.com/livehls/68ef86320630444b1f796875/index-f2-v1-a1.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/6/148286.v2.png" group-title="INDONESIA IPTV 🇮🇩", FICOM TV
-#EXTVLCOPT:http-referrer=https://tv.garden/
-https://v3.siar.us/ficomchannel/live/playlist.m3u8
-
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTINF:-1 tvg-id="DENS Food Channel.id" tvg-url="https://www.bevy.be/bevyfiles/indonesiapremium2.xml" tvg-logo="https://picture.dens.tv/wp/img/whatson_v2/1280x720/Logo%20DFC.png" group-title="INDONESIA IPTV 🇮🇩",Dens Food Channel (DensTV)
-#EXTVLCOPT:http-referrer=https://delta.dens.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://op-group1-densxvisionhd-1.dens.tv/h/h248/04.m3u8
-https://op-group1-swiftservehd-1.dens.tv/h/h221/01.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYSVdhaMAbDI7t7HJv8iWxq3_ZvMcWQYQlsQ&usqp=CAU" group-title="INDONESIA IPTV 🇮🇩",JITV HD
-http://103.255.15.222:1935/tv/jitv_720p/playlist.m3u8
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://klik.tvri.go.id/
-https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-#EXTINF:-1  tvg-id="Magna Channel.id" tvg-logo="https://i.ibb.co.com/hV6Z2SP/magna.png" group-title="INDONESIA IPTV 🇮🇩", MAGNA TV 🇮🇩
-https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Mentari TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://thumbor.prod.vidiocdn.com/59CZO-IVdps6hUK6gEQqn-w-bCw=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/8237/18585d.png" group-title="INDONESIA IPTV 🇮🇩",Mentari TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
-https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=8237
-
-#EXTINF:-1 tvg-id="usa.mtv" tvg-name="USA MTV" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",USA MTV
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://23.237.104.106:8080/USA_MTV/index.m3u8
-
-#EXTINF:-1 cuid="1061" tvg-name="WildEarth" tvg-id="plex.tv.WildEarth.plex" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-logo="https://cdn-icons-png.freepik.com/512/8420/8420425.png" group-title="INDONESIA IPTV 🇮🇩",WildEarth 🇺🇸
-https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-60d4edddb2fdec002c141135.m3u8
-
-#EXTINF:-1 cuid="1075" tvg-name="Wild Planet 🇺🇸" tvg-id="GBBB5000002PL" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-logo="https://cdn-icons-png.freepik.com/512/8420/8420425.png" group-title="INDONESIA IPTV 🇮🇩",Wild Planet 🇺🇸
-https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8
-https://is.gd/AN3Wnm?GBBB5000002PL.m3u8
-
-#EXTINF:-1 cuid="1065" tvg-name="BBC Earth" tvg-id="656535fc2c46f30008870fae" tvg-logo="https://github.com/inspirationlinks/m3u/raw/live/LogosTv/BBCEarth.webp" group-logo="https://cdn-icons-png.freepik.com/512/8420/8420425.png" group-title="INDONESIA IPTV 🇮🇩",BBC Earth 🇬🇧
-https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
-https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/656535fc2c46f30008870fae/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=web&deviceMake=Revolucioniptv&deviceDNT=1
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",IQRAA 1
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",IQRAA 2
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",IQRAA 3
-https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
-#EXTINF:-1  tvg-id="" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",Al Quran Shrja
-https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
-
-#EXTINF:-1 cuid="1414" tvg-name="Italian Fishing TV 🇮🇹" tvg-id="IT600001L6" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",Italian Fishing TV 🇮🇹
-https://d2n1ucuifwse4q.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5nki8b8udz6dm/index.m3u8
-https://fms.premio.link/fishingtv/playlist.m3u8
-#EXTINF:-1 cuid="1416" tvg-name="Hunt Fish TV 🇺🇸" tvg-id="5747" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",Hunt Fish TV 🇺🇸
-https://streams2.sofast.tv/ptnr-stirr/genre-Sports/lang-English/ctgr-Sport/title-HUNT_FISH_TV/sofastplayout/WiseM3U8_2/master.m3u8
-#EXTINF:-1 cuid="1417" tvg-name="Wild TV 🇨🇦" tvg-id="6439" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",Wild TV 🇨🇦
-https://dfhsahpa45kk2.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/STIRR-MuxIP-WildTV/476.m3u8
-#EXTINF:-1 cuid="1419" tvg-name="Wired2Fish" tvg-id="66854521ca7468000880acfe" tvg-logo="https://pbs.twimg.com/profile_images/1717235845403758593/qFzMJqpw_400x400.jpg" group-title="INDONESIA IPTV 🇮🇩",Wired2Fish 🇺🇸
-https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8
-https://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/66854521ca7468000880acfe/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=web&servertSideAds=false&&deviceMake=github.com/inspirationlinks&deviceDNT=1
-
-
-==================================================OLAHRAGA===============================================
-
-#EXTINF:-1 tvg-logo="http://wsrv.nl/?url\u003dhttps://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="☆SPORT+☆",FIFA+ English 1
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://f7ccf7fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXB0X0ZJRkFQbHVzUG9ydHVndWVzZV9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://wsrv.nl/?url\u003dhttps://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="☆SPORT+☆",FIFA+ English 2
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://wsrv.nl/?url\u003dhttps://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="☆SPORT+☆",FIFA+ FRANCE
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://wsrv.nl/?url\u003dhttps://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="☆SPORT+☆",FIFA+ WOMEN
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
-
-#EXTINF:0 group-title="☆SPORT+☆" tvg-logo="https://bit.ly/4193wOv",LIVE 24 -01
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/4b/e0/ce/4be0cee31d8f18eb83ca8d4799b2f8fe.jpg" group-title="☆SPORT+☆",FX SPORTS 1
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2fbdaa3bea0d0323ae011b318d1db716:8726ef7eaf5b9dce15fb6aa9f80bd53f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/9a/75/e2/9a75e2c98a67c6c67adc64211cb342cf.jpg" group-title="☆SPORT+☆",FX SPORTS 2
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/7f/7b/67/7f7b67c9a9fd36132bdccd94756b0c79.jpg" group-title="☆SPORT+☆",FX PREM
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/e2/e5/61/e2e561274ae8c25214c4088b9a7c692e.jpg",SPORTV 1
-#EXTGRP: ☆SPORT+☆
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eaea45512d137def15b209a089cafd14:8d42db746ed0c4df61729b0d68d42bd7
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/rkhugudynd/out/v1/f7763e695c3b469594ed89fa163ebf0c/cenc-sd.mpd
-
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/e2/e5/61/e2e561274ae8c25214c4088b9a7c692e.jpg",SPORTV 2
-#EXTGRP: ☆SPORT+☆
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
-
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/e2/e5/61/e2e561274ae8c25214c4088b9a7c692e.jpg",SPORTV 3
-#EXTGRP: ☆SPORT+☆
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase
-
-#EXTINF:-1 tvg-id="TSN 3" tvg-logo="https://i.pinimg.com/736x/62/b1/27/62b127fc977af0bfbe193f1a45d2beb6.jpg" group-title="☆SPORT+☆",TSN 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
-#EXTVLCOPT:network-caching=1000
-#EXTVLCOPT--http-reconnect=true
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8ce20e2a4b3dd04e0a6e5469b7cb47be:163c323b65d0597b13f037641fd67b1e
-http://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/mttgh1c4ei/out/v1/9cc664b146744e2ba23066aa048efbc5/cenc.mpd?token=gH6favjoMIy0Ci5tFBoo8AuyzMvw1EMQ
-
-#EXTINF:-1 tvg-id="TSN 3" tvg-logo="https://pic.dens.tv/tv_183x174/Motorvision+_new%20logo183x174@3x.jpg" group-title="☆SPORT+☆",Motorvision+ ID
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://www.panentv.com/
-http://op-flashcon-digdayahd-1.dens.tv/h/h09/index.m3u8?app_type\u003dweb\u0026userid\u003dlite\u0026chname\u003dMotorvision%2B
-
-#EXTINF:-1 tvg-id="TSN 3" tvg-logo="https://pic.dens.tv/tv_183x174/Motorvision+_new%20logo183x174@3x.jpg" group-title="☆SPORT+☆",Motorvision+ ID
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/http://op-flashcon-digdayahd-1.dens.tv/h/h71/wedo_sport.m3u8?app_type\u003dweb\u0026userid\u003dlite\u0026chname\u003dwedoSports
-
-#EXTINF:-1 tvg-id="TSN 3" tvg-logo="http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://image.xumo.com/v1/channels/channel/99951134/168x168.png?type\u003dcolor_onBlack" group-title="☆SPORT+☆", UFC
-https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?ads.xumo_channelId\u003d99951134\u0026ads._fw_ifa_type\u003d\u0026ads._fw_did\u003df3125d0a-e6d4-4161-9855-942a93ed0928\u0026ads.amznappId\u003d\u0026ads.lat\u003d\u0026ads.lon\u003d\u0026ads.os\u003d\u0026ads.osv\u003d\u0026ads.asnw\u003d\u0026ads.caid\u003dUFC\u0026ads.csid\u003dxumo_web_UFC_ssai\u0026ads._fw_is_lat\u003d0\u0026ads._fw_us_privacy\u003d\u0026ads._fw_coppa\u003d0\u0026ads.genre\u003dSport,Sports,SA,SC,SE,SN\u0026ads._fw_content_category\u003d\u0026ads._fw_content_language\u003den\u0026ads._fw_content_genre\u003dSport,Sports,SA,SC,SE,SN\u0026ads._fw_content_rating\u003d\u0026ads.xumo_contentId\u003d3345\u0026ads.xumo_contentName\u003dUFC\u0026ads.xumo_providerId\u003d3345\u0026ads.xumo_providerName\u003dUFC\u0026ads._fw_deviceMake\u003dGitHubAction\u0026ads._fw_device_model\u003dPythonScript\u0026ads.channelId\u003d99951134\u0026ads.xumo_platform\u003dweb\u0026ads.site_id\u003d\u0026ads.appName\u003dxumo\u0026ads.appVersion\u003d1.0.0\u0026ads._fw_app_bundle\u003dweb.xumo.com\u0026ads._fw_app_store_url\u003d
-
-#EXTINF:-1 tvg-id="TSN 3" tvg-logo="http://gvisiontv.channell.my.id/kitkat/untukstbkitkatmenolakpunah/https://image.xumo.com/v1/channels/channel/99951530/168x168.png?type\u003dcolor_onBlack" group-title="☆SPORT+☆", ONE
-https://dbrb49pjoymg4.cloudfront.net/10001/99951530/hls/master.m3u8?ads.xumo_channelId\u003d99951530\u0026ads.xumo_streamId\u003d99951530\u0026ads.channelId\u003d99951530\u0026ads.channelName\u003dC15OneChampionship_us\u0026ads.caid\u003dC15OneChampionship\u0026ads.csid\u003dxumo_web_C15OneChampionship_ssai\u0026ads.genre\u003dSport,Sports,SC\u0026ads._fw_content_genre\u003dSport,Sports,SC\u0026ads._fw_coppa\u003d0\u0026ads.xumo_contentId\u003d4403\u0026ads.xumo_contentName\u003dC15OneChampionship\u0026ads.xumo_providerId\u003d4403\u0026ads.xumo_providerName\u003dC15OneChampionship\u0026ads._fw_ifa_type\u003d\u0026ads._fw_did\u003d57c1fdd8-6295-4541-8f01-a9e1baee7486\u0026ads.amznappId\u003d\u0026ads.lat\u003d\u0026ads.lon\u003d\u0026ads.os\u003d\u0026ads.osv\u003d\u0026ads._fw_is_lat\u003d0\u0026ads._fw_us_privacy\u003d\u0026ads._fw_content_category\u003d\u0026ads._fw_content_language\u003den\u0026ads._fw_content_rating\u003d\u0026ads._fw_deviceMake\u003dGitHubAction\u0026ads._fw_device_model\u003dPythonScript\u0026ads.xumo_platform\u003dweb\u0026ads.site_id\u003d\u0026ads.appVersion\u003d1.0.0\u0026ads._fw_app_bundle\u003dweb.xumo.com\u0026ads._fw_app_store_url\u003d\u0026ads.appName\u003dXumoPlay
 
 ====================================BIOSKOP KAUMLOWO=======================================
 
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/06/waxnw1NpzTPY5JkqWvu0muSopRJ-152x228.jpg" group-title="BIOSKOP KAUMLOWO",  Desert Warrior (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTHTTP:http-referrer=https://playerngefilm21.rpmlive.online/
-https://playerngefilm21.rpmlive.online/hls/fFJdKKi4ylQoXfnPDjZeBg/gee/xieomjsc/9awgf3/tt/index-f1-v1-a1.m3u8?v=1766826492
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 
-#EXTINF:-1 tvg-logo="https://poster.showcdnx.com/wp-content/uploads/2026/05/film-mortal-kombat-ii-2026-lk21-150x225.jpg.webp" group-title="BIOSKOP KAUMLOWO", Mortal Kombat II (2026) new
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTHTTP:http-referrer=https://savefiles.com/
-https://s1.savefiles.com/v/01/00346/abdpu4icrygs_n/Mortal.Kombat.II.2026.720p.WEB-DL.Sub.May.Eng.Ind.x264.AAC-PENCURiMOViE.SBS.mkv.mp4?t=Ot9F3Zi8mwNVBIUAXsTnMJ8761ZS5cIwoWXra6hbnds&s=1781153095&e=43200&v=47913&sp=2000&i=0.0
-
-#EXTINF:-1 tvg-logo="https://s9.iix.llc/wp-content/uploads/2026/04/29Jdsak3SrwGds5k1t43kH6Khed-152x228.jpg" group-title="BIOSKOP KAUMLOWO",The Legend of Aang The Last Airbender (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://playerngefilm21.rpmlive.online/
-https://playerngefilm21.rpmlive.online/hls/WNCir7mpKnIuYumMUVcYaQ/qu/skucp8et/h8jyxz/tt/index-f2-v1-a1.m3u8?v=1766826492
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/05/8ehYxUh5MWE41AeE9gkHE8DKzvB.jpg" group-title="BIOSKOP KAUMLOWO", Tom Clancy’s Jack Ryan Ghost War (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/Xrf4xXr9
-https://pixeldrain.com/api/file/Xrf4xXr9?download
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/06/oMFdQE5hMJ9JjhNORegwTo0GKmh-170x255.jpg" group-title="BIOSKOP KAUMLOWO", Fuze (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#EXTHTTP:{"Origin": "https://vidara.so", "Referer": "https://vidara.so/"}
-https://s2-100-es3.s1q2105.com/hls2/47xaTAvolTFZf/master.m3u8?token=ad8a35ba9bb1c2c468b7b407c62690a5-1780916624-43.252.106.130-467662173c2793c4f0d445537dd258fe633a2d89f240a4e2dba92281c5354ab1
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/05/ul4dQcA68mtSx8J56N5gEcaCCtP-170x255.jpg" group-title="BIOSKOP KAUMLOWO", My Dearest Assassin (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/rTXejqSc
-https://pixeldrain.com/api/file/rTXejqSc?download
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/04/mTcXNQHnabavseapSfcAKhTnC3V-170x255.jpg" group-title="BIOSKOP KAUMLOWO", Ballistic (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/kft1wp85
-https://pixeldrain.com/api/file/kft1wp85?download
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/06/xIZ8huVdXCL7OMtsjd3XvmFP5sK-152x228.jpg" group-title="BIOSKOP KAUMLOWO", Seven Snipers (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.
-#EXTHTTP:http-referrer=https://playerngefilm21.rpmlive.online/
-https://playerngefilm21.rpmlive.online/hls/ivsROBiM6ZTieSMgx9BwnA/us/qt5b831q/h35m8m/tt/index-f2-v1-a1.m3u8?v=1766826492
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/05/udXvLxC5gAqN8SinemyFBEcHpTf-170x255.jpg" group-title="BIOSKOP KAUMLOWO", The Magic Faraway Tree (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.
-#EXTHTTP:http-referrer=https://playerngefilm21.rpmlive.online/
-https://playerngefilm21.rpmlive.online/hls/Oo1VDebu0J3r1AnjuahMhw/tab/krnvuyuf/hcxlhi/tt/index-f1-v1-a1.m3u8?v=1766826492
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/04/e5EKqk9V7N3w0WvYFhl6wSVrMp0-170x255.jpg" group-title="BIOSKOP KAUMLOWO", Brothers Under Fire (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/weSyb2ND
-https://pixeldrain.com/api/file/weSyb2ND?download
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/04/jRf89HVEtBZiSnOXXWDhZOfuTwW-170x255.jpg" group-title="BIOSKOP KAUMLOWO", Ready or Not Here I Come (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.
-#EXTHTTP:http-referrer=https://pixeldrain.com/u/CG6Wa8ji
-https://pixeldrain.com/api/file/CG6Wa8ji?download
-
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/04/adk8weka3O5648g3de4z3y4aE7G-170x255.jpg" group-title="BIOSKOP KAUMLOWO", Thrash (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.
-#EXTHTTP:http-referrer=https://pixeldrain.com/u/TCxC6xtX
-https://pixeldrain.com/api/file/TCxC6xtX?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/05/7NrvUI3vnW8H3rD7ExKcTL7KRcQ.jpg" group-title="BIOSKOP KAUMLOWO", Beast (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.
-#EXTHTTP:http-referrer=https://pixeldrain.com/u/68T54ikC
-https://pixeldrain.com/api/file/68T54ikC?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/03/mjkS2iAgWj3ik1DTjvI15nHZ7yl.jpg" group-title="BIOSKOP KAUMLOWO", Send Help (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.
-#EXTHTTP:http-referrer=https://pixeldrain.com/u/yPt5t3aV
-https://pixeldrain.com/api/file/yPt5t3aV?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/05/fwnXwNRnxwtCJXLsM0EiRm2Vvoc.jpg" group-title="BIOSKOP KAUMLOWO", God of Frogs (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/7e6P69Lh
-https://pixeldrain.com/api/file/7e6P69Lh?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/05/yMztFelubPpfCqDIWFn7jCl0ZMK.jpg" group-title="BIOSKOP KAUMLOWO", Son of Revenge The Story of Kalevala (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/3dukMgbh
-https://pixeldrain.com/api/file/3dukMgbh?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/04/ygWXPL0RS91JyJPNOfK34eV3bRE.jpg" group-title="BIOSKOP KAUMLOWO", Vengeance (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/FpbNeqGQ
-https://pixeldrain.com/api/file/FpbNeqGQ?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/04/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg" group-title="BIOSKOP KAUMLOWO", Crime 101 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/e2jwRaWX
-https://pixeldrain.com/api/file/e2jwRaWX?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/02/sojEzvfxR2DBcDSJyAisX8TWjov.jpg" group-title="BIOSKOP KAUMLOWO", The Bluff (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/99fdq2kh
-https://pixeldrain.com/api/file/99fdq2kh?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/01/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg" group-title="BIOSKOP KAUMLOWO", The Wrecking Crew (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/u7F3mooj
-https://pixeldrain.com/api/file/u7F3mooj?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/01/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" group-title="BIOSKOP KAUMLOWO", The Rip (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/prhK8LMh
-https://pixeldrain.com/api/file/prhK8LMh?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2019/11/kTQ3J8oTTKofAVLYnds2cHUz9KO.jpg" group-title="BIOSKOP KAUMLOWO", Rambo Last Blood (2019)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/CEKZf6wT
-https://pixeldrain.com/api/file/CEKZf6wT
-https://pixeldrain.com/api/file/CEKZf6wT?download
-https://pixeldrain.com/api/file/CEKZf6wT?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2023/01/r8LPeldxskHrGJTPfhICguCip2H.jpg" group-title="BIOSKOP KAUMLOWO", Rambo (2008)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/53FDRvXz
-https://pixeldrain.com/api/file/53FDRvXz?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/04/aROe6QU12FTDhF6Lw9YHZqeCZUq.jpg" group-title="BIOSKOP KAUMLOWO", Protector (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/yo5EQMNe
-https://pixeldrain.com/api/file/yo5EQMNe?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/04/5xgxxmLivJXL8aF0HdZfpx8aAIo-300x450.jpg" group-title="BIOSKOP KAUMLOWO", Psycho Killer (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/P4dSaxYR
-https://pixeldrain.com/api/file/P4dSaxYR?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/04/pyok1kZJCfyuFapYXzHcy7BLlQa.jpg" group-title="BIOSKOP KAUMLOWO", Mercy (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/2pmvLkZ2
-https://pixeldrain.com/api/file/2pmvLkZ2?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/03/ipTXhWCJgeg5RN0CpmFZYDzOzQi.jpg" group-title="BIOSKOP KAUMLOWO", Wardriver (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/2n2aMhTD
-https://pixeldrain.com/api/file/2n2aMhTD?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/03/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg" group-title="BIOSKOP KAUMLOWO", War Machine (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/Z6qgJxX3
-https://pixeldrain.com/api/file/Z6qgJxX3?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.net/wp-content/uploads/2024/02/vRdnxy6L4NQyKfcoxKuz7lokXmm.jpg" group-title="BIOSKOP KAUMLOWO", Avatar The Last Airbender s2e1 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/x9qXL9V4
-https://pixeldrain.com/api/file/x9qXL9V4?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.net/wp-content/uploads/2024/02/vRdnxy6L4NQyKfcoxKuz7lokXmm.jpg" group-title="BIOSKOP KAUMLOWO", Avatar The Last Airbender s2e2 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/6uVbTXh3
-https://pixeldrain.com/api/file/6uVbTXh3?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.net/wp-content/uploads/2024/02/vRdnxy6L4NQyKfcoxKuz7lokXmm.jpg" group-title="BIOSKOP KAUMLOWO", Avatar The Last Airbender s2e3 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/ri4pW4UD
-https://pixeldrain.com/api/file/ri4pW4UD?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.net/wp-content/uploads/2024/02/vRdnxy6L4NQyKfcoxKuz7lokXmm.jpg" group-title="BIOSKOP KAUMLOWO", Avatar The Last Airbender s2e4 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/EQPWHGVa
-https://pixeldrain.com/api/file/EQPWHGVa?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.net/wp-content/uploads/2024/02/vRdnxy6L4NQyKfcoxKuz7lokXmm.jpg" group-title="BIOSKOP KAUMLOWO", Avatar The Last Airbender s2e5 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/41ieshNL
-https://pixeldrain.com/api/file/41ieshNL?download
-
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.net/wp-content/uploads/2024/02/vRdnxy6L4NQyKfcoxKuz7lokXmm.jpg" group-title="BIOSKOP KAUMLOWO", Avatar The Last Airbender s2e6 (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/aoYf8wnG
-https://pixeldrain.com/api/file/aoYf8wnG?download
 
 =============================
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/id/2/27/Poster_13_Bom_di_Jakarta.jpg" group-title="BIOSKOP INDO",13 Bomb Di Jakarta
-https://pixeldrain.com/api/file/ezqDwxkK?download
-https://pixeldrain.com/api/file/ZQVckcfF?download
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/cL2KULWckh0p6EGIVACzZPR5rh3.jpg" group-title="BIOSKOP INDO",Imam Tanpa Makmum
-https://pixeldrain.com/api/file/JKM91MwQ?download
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/fMaxCjekSd9g4qyyAEYm3cvckui.jpg" group-title="BIOSKOP INDO",Sewu Dino
-https://pixeldrain.com/api/file/RAo1H7gc?download
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/kxhqebpoVDye8XDrWsLUpItucv5.jpg" group-title="BIOSKOP INDO",Layangan Putus The Movie
-https://pixeldrain.com/api/file/6fwxFxx9?download
+#EXTINF:-1 tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/fISMHOSeF06WE9HnIJv88m8B9XR-60x90.jpg" group-title="IPRIME BIOSKOP INDO",Nobody Loves Kay (2026)
+https://buzzheavier.com/mzuazt6rc4w3/download?t=MTc5NTg0NjQyNTA1NA.hwlXfw6zIhnPdmmuHW7AymqTgJ1sDL7it6qxYA88UUQ
 
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/05/fPJ9OjLgAQoLZrPeL6ZfQwNkfPK-170x255.jpg" group-title="BIOSKOP INDO", Agak Laen Menyala Pantiku! (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTHTTP:http-referrer=https://pixeldrain.com/u/M3MFsUru
-https://pixeldrain.com/api/file/M3MFsUru?download
+#EXTINF:-1 tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/iAMLU1q565yXIdO24dJwucZAGmQ-60x90.jpg" group-title="IPRIME BIOSKOP INDO",Sihir Tanah Kubur (2026)
+https://buzzheavier.com/qfukxpsirnsd/download?t=MTc5NTg0Njg1MjIzOA.z4gAD_ji9QTdbYA5Dt57LYnVCdMYfeffJ7h8pBnv6M0
 
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/05/sCTA6pGCLx7NjzMu3ZESlvfguLL-170x255.webp" group-title="BIOSKOP INDO", Sebelum Dijemput Nenek (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTHTTP:http-referrer=https:https://pixeldrain.com/u/EWHNrpfu
-https://pixeldrain.com/api/file/EWHNrpfu?download
+#EXTINF:-1 tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/sAepBid10sCZFU3SOaEmwll48S3-60x90.jpg" group-title="IPRIME BIOSKOP INDO",Children of Heaven (2026)
+https://buzzheavier.com/heya8rwpvj7z/download?t=MTc5NTg0NzA0MjQzOA.zT3g-zh6K-89cVzdUEr9gNE-4gRlApqLyQesTvqcXOg
 
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/05/84Az3SHKRJDg971KQ0j9nZWYTcf-170x255.jpg" group-title="BIOSKOP INDO", Alas Roban (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTHTTP:http-referrer=https://pixeldrain.com/u/VLXZJPNu
-https://pixeldrain.com/api/file/VLXZJPNu?download
+#EXTINF:-1 tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/5xGB0dyoA0hpa0WtrKnqmMXvU5c-60x90.jpg" group-title="IPRIME BIOSKOP INDO",Petaka Gunung Welirang (2026)
+https://buzzheavier.com/i74avtsw164n/download?t=MTc5NTg0NzIwMTMzNg.Zf23gx5IDlksYCknAjIOkSFDcFru3FwcMYWnubd_mbg
 
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/05/8YzFxF44uaDxzLEGa64etR0vDzT.jpg" group-title="BIOSKOP INDO", Suka Duka Tawa (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTHTTP:http-referrer=https://pixeldrain.com/u/qxkWpeAr
-https://pixeldrain.com/api/file/qxkWpeAr?download
+#EXTINF:-1 tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/w9B66TqXL0WGw2roQOk3ohxJQWM-60x90.jpg" group-title="IPRIME BIOSKOP INDO", Warkop DKI: ViRaLiN dOoOoNg..!! (2026)
+https://buzzheavier.com/8xwidz43situ/download?t=MTc5NTg0NzM5NDg5OQ.l5L6ExVGF-Dv-QeKwaZzweTfiBHRn42SRu_LbPd3qfo
 
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/05/avFrX5pi0iojFe5G4reUReyzA2m-170x255.jpg" group-title="BIOSKOP INDO", Musuh Dalam Selimut (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/Wp484jYg
-https://pixeldrain.com/api/file/Wp484jYg?download
+#EXTINF:-1 tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/kIAltyOVZFIRFFFgBUBABb0HyF7-60x90.webp" group-title="IPRIME BIOSKOP INDO",Badut Gendong (2026)
+https://buzzheavier.com/m38bve6yz802/download?t=MTc5NTg0ODAyMjU2MA.vW6IZ1e38ukPgHIJvpOil0W1Tm2MsDzHycb6mwLSqUo
 
-#EXTINF:-1 tvg-logo="https://new35.ngefilm.site/wp-content/uploads/2026/05/p5Rww9JrI2O3wDdQK16yPdptbKI-170x255.jpg" group-title="BIOSKOP INDO", Comic 8 Revolution Santet K4bin3t (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-https://pixeldrain.com/api/file/e5E75fj8?download
+#EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https%3A%2F%2F213.232.235.172%2Fwp-content%2Fuploads%2F2026%2F10%2F90QpZP532pIP08Do5aSd4alQP2g-60x90.jpg&w=800&q=80" group-title="IPRIME BIOSKOP INDO",Air Mata Buaya (2026)
+https://d5221.datatransfer.to/d/7by4gcfg6cosj4l46fwv3hpcq6feztlary6htilxuqgraidommyo23ehoy3encoehnqit3qe/PUTAR.IN.Crocodile%20Tears-480P.mp4
 
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/05/1cKmQ5Hvs9SzlJSEpYSaz4Z0Era.jpg" group-title="BIOSKOP INDO",Qorin 2 (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/S3iEasDF
-https://pixeldrain.com/api/file/S3iEasDF?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/l403J4tkqgAhEVdK8KgNnTlnzkj.jpg" group-title="IPRIME BIOSKOP INDO",Monster Pabrik Rambut (2026)
+https://pixeldrain.com/api/file/xopkr56F?download
 
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.com/wp-content/uploads/2026/05/7TS9QYBYnLDJBGfGuU9WmSZWReW.jpg" group-title="BIOSKOP INDO",Modual Nekad (2025)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/HYfNan2B
-https://pixeldrain.com/api/file/HYfNan2B?download
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",Sekawan Limo 2 - Gunung Klawih (2026)
+https://pixeldrain.com/api/file/mPFGiJn7?download
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w185/wNpzl8zFKzssy18qiecIzzAKZpm.jpg" group-title="BIOSKOP INDO",Warung Pocong (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
-#EXTHTTP:{"Origin": "https://savefiles.com", "Referer": "https://savefiles.com/"}
-https://s3.savefiles.com/hls2/01/00364/lang/eng/666ri889zdyp_eng/index.m3u8?t=4ZHz-F3qEqVPK74r_Qvx17du4O_TcEgdJt_YbA35vKY&s=1781716669&e=43200&v=221831&srv=s4&i=0.0&sp=0&fr=666ri889zdyp
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg" group-title="IPRIME BIOSKOP INDO",the-ghost-and-the-gun-2026
+https://video-downloads.googleusercontent.com/ADGPM2mWLt8AKJ0gYyqOL7zB60VsSY08rmsrFpY86f3ezuM1yTRh-6TmwHdFcSSBisaWBko-8UzLFSa9xYJ2KgO4uBnmgVpyfZcuVxnUZGc_QmCY9GAPvPrJqsXyZs7iMDQEdsamqTHro5yFrf4_Dhk3XhxuVT9cFwvtlENzfXHh-WfjeMwSXZXUWNutwkTNfCfvNmsNST4xQScWLApttcWZ3DhkowjBMlZ2SlqmAZE7_UBp7Ov6XGy_9WRDkeWQjsZ5eeWdS5qxx2q4Y3W6FmQI6Jb7dscTwrwV-7fFe2ARqbE6f5AyBxm_GvNxNcCgT7dNtukui9DrxgNQ0nXpgI2ZFApbOexUSUHF_8BgUihTlghtYaSkyADw0JCJXca9WUYP6VetAfG4BlV2xt9JUkFSb224QBgcp2h0QeOEAjkt3-FMSRTYqZn-vYS7Z-bL0FaaYTvOb4jeB3-W_YkW0wbgTgC7dDT0oX_o5OCzhjQqDG0IqT86h4mVspkSUPclAOr6joUUX22y9ge3DH7p2s-GnZXhiG_2qDBfkGe7hFymvRGY_Vj8t9n8liYTKCcq3OrnGZiJSgpH5v0f3tC8o0uD_gCpMNnrQBgftrXOOrIelb7SOCgFDO-24AtaI_Yg9C_6LvDQNkePFZHDBucusqJsk4UABjgBhNmrahwOlpzQ0DBjuCOBrpaXyhD7yPRZHV-zYX2NBtEZpyTYtaLUAkNWgHh_eqtu2LhVX3mTb5YslpejpUbE-yNOUbfrlqrIbswnuIjyKc39ivdXUq7UYX_dt2zGlrhJ0TBu5sCSXODjJZ_qk7L8n9M7X_YXvbCzPVbaGmehG2hC0kBye_lgnAQNMQN-cGbmVKmkUvt7XYVHerPye7MHzdAzOYm8EjtvDojfeV80UnI71YBsocqy1hnTVn5ts5ubH5FF2q0GBHshuF5y_VwSxVXGMRcSzeycgUL2RA1zzVl-oOt8nGagsAL_H4G7f4knu_HdtWMy6W0KGa0ak88Rkfje_bnmQjwuMh6wpO8sPwnpMpFqEfGXbRGzSvMarvw90vSCerbQN-dRMucML5_toCayBFc_ww-RDQ1EYD_uGXG1SNFXE9pCw9Hgfr2jkMVZga2ldB7zmLqWAdEF7L-iaCoO8uxZUE9Q3hLLtoBYIaMXCYcZR6sQUqYXc9MymjWx7f9K72LZi__LdqjL4k2-8EXnbp6fw_M2zupXZ26_dJEGZJDd0EN0MZLxvpeXeglZuprHvYJCW3eusfMYVw09cfnTgJjUmSTEmublCKWTvTafVLLSItuD72XLxwbtbRvHWTC3EIqZP3eQenUAtOwdfELrgyDviFy3-u4txRSyl6WaRilt9PSLqlmmVu15lH6qsQ39-ZFzvc-Ev5tjRQ5k2VXVQBY7BbiFbhMxSc1G_pRCDqj0rdUUBDcOnda87gzi3ecsgH-7zhIYslfYlR-eKkzalNIZUWCsviDjf9RSn0XAFS73avbr1AEkyqhBt7cHOw
 
-#EXTINF:-1 tvg-logo="https://v3.pusatfilm21info.net/wp-content/uploads/2026/06/fA7ByoOADIcwq363GdLbFZl2zgJ.jpg" group-title="BIOSKOP INDO", Kafir Gerbang Sukma (2026)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:151.0) Gecko/20100101 Firefox/151.0
-#EXTVLCOPT:http-referrer=https://pixeldrain.com/u/5xDqNRHD
-https://pixeldrain.com/api/file/5xDqNRHD?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/sAepBid10sCZFU3SOaEmwll48S3.jpg" group-title="IPRIME BIOSKOP INDO",children-of-heaven-2026
+https://pixeldrain.com/api/file/b1L4xLUm?download
 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP INDO",
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg" group-title="IPRIME BIOSKOP INDO",Serangan Balik -never-surrender-2026
+https://video-downloads.googleusercontent.com/ADGPM2le64p4-o-btM1mLC_bGj6__mK_M-IHCUVp-gIp-EPgVhyMcyIPCApxNmwY0hw3H_f6y9RM224Kpp-62cBXmOTHeqHldka1iKgQpvJTaUSJzKr5qoEukIdr6R9zZsRjoaLF8-2-gmp4g43yskNBlgna4PqzN3hYdmCXzPKiGwyxVCzT59WLkUP-ZH6WR89p4Qz_a_oM_xd7iXoex86NNGtRz_TTrGUQISIt2wTFo5IFtdVlGKcf55dymEn_cIYOJElaDxzqU1ZsMoTSsJRy4-d74Hhz1jH0ViFFDB_EjCJMEvOspKvSRY9VpWNk4Zco2eCNITPiH5Zwcd7gawKtxAbvnfpXWXYOFePy3cxsVFgmdB48AsWsVT2im_6sD4HymMwOqfOzXsJb1UzvaoIVTMYwgKekZJBO4r-PM5E4cCJcGbCJGxncgnbRJcAxsDDeJDjP0rZuaL0eY6gLU0HP3Zs1qK1Pjjf7bZhvgt4ZmooEJwiogTYXEH0Tb-_UCMbq_QN_LirMIpyvGf_N6QIzGVXWbFgjW73Hdnp0JL2JK2nRYxM4VPM8Odks4QTRQfYO9CSoF8RNQMvNPBt3b9UMc8Nx6tfNN23WLGXQJIukkRIx8yTMxmAH9165mKypb2NaLaaobX8JmyvHK6wS91VVLTYynqsXWsXuQcyAviPtLiyUeaR9_WxrYdyCKcZvSP4vnhzZINsaN2NOoMuJvGnru-bO3_r4Mbp_LwaFw4r6xbQBdGzVzVtZZ__PexRMkWRcaPs3MCXCqgMv7ylUzF7NGOthuZXb8zVavyQIrh4FOX-NCIB2FKF9cWfbdNl1SQOH1S5Ko3TxAnyQqXr72T_doT2UpLqK8uWQwDRzrkZQcq3yQZcYLr0k7tch-WMOwZrnRgwD9K1Sc_QSWvyycM8yIeQp6Ib9EUCPsNr9uH74hdx3UUnVWelq07VM8JoV6dM0G07rqRhi8MMeDoFJJm5ve2unrRlhmQTlqHf87rx7CtwysSaEc17w8eaJu0UaF1QUONuCE7fGEeu3AmpFCdg9LnSHzh7_ankgKjdguMpBTSXsW3Ruw8McAnraSQOiL1y7VhEPV3uU9gVrYT6Wjop4L4B9AJlSsdONXs5z6qd2Qox_vZVDLYz821UGQNo9KrMAvALdezXllCni5FsAcZpuP1dxJLsxIH6PwgGwtoytiSbRi-qST4U0ZrHyqjoOorGyY2yWMhu291r8Ce5eePO556GAsvzy_w
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg" group-title="IPRIME BIOSKOP INDO",Serangan Balik (2026)
+https://pixeldrain.com/api/file/nKBAA97E?download
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/u4zui9IkRaIuCZwSogAMQSpjWax.jpg" group-title="IPRIME BIOSKOP INDO", AIN (2026)
+https://pixeldrain.com/api/file/oN54Xu73?download
 
-
-
-
-
-
-
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 
 
 
