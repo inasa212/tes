@@ -152,6 +152,11 @@ https://video-downloads.googleusercontent.com/ADGPM2kHBMDULbZ8bTl04-QcZkOZqq2XC0
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/1ApfSA8JTqeha3GTFEY8syV4auq.jpg" group-title="BIOSKOP IPRIME", Heart of the Beast (2026)
 https://pixeldrain.com/api/file/ZfhXSaiM?download
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg" group-title="BIOSKOP IPRIME", Crime 101 (2026)
+https://pixeldrain.com/api/file/e2jwRaWX?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg" group-title="BIOSKOP IPRIME", Mike & Nick & Nick & Alice (2026)
+https://pixeldrain.com/api/file/R9BP5SgK?download
+
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 
 
@@ -238,11 +243,6 @@ https://pixeldrain.com/api/file/szRsLWWi?download
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg" group-title="IPRIME BIOSKOP INDO", The Furious-joe taslim-yayan (2026)
 https://pixeldrain.com/api/file/5a4ZwjGr?download
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg" group-title="IPRIME BIOSKOP INDO", Crime 101 (2026)
-https://pixeldrain.com/api/file/e2jwRaWX?download
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg" group-title="IPRIME BIOSKOP INDO", Mike & Nick & Nick & Alice (2026)
-https://pixeldrain.com/api/file/R9BP5SgK?download
 
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
