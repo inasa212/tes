@@ -230,8 +230,16 @@ https://pixeldrain.com/api/file/8kLk6BBo?download
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-way-warrior-kid-2026-lk21.jpg.webp" group-title="BIOSKOP IPRIME", Way of the Warrior Kid (2026)
 https://drive.usercontent.google.com/download?id=1NAhQ2eLsA8eOjtAefz9wC-vuPtIJtV0H&export=download&authuser=0&confirm=t&uuid=86d2959f-1d04-4ecf-bc1e-2045a97f4ed2&at=AMrWOn1XmWVNzpGEuLi_lIE7-qoF%3A1796362190401
 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="https://arringtonaccuracy.com/wp-content/uploads/2026/11/2gpk2qdgMGCvju44Lp04rTBT86G-170x255.jpg" group-title="BIOSKOP IPRIME", Ghosts- The Possession of Button House (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+https://drrh37sqosrl.premilkyway.com/hls2/01/15308/pt29gyg877f4_n/index-v1-a1.m3u8?t=vp-n3fw2htMCOLK4X9Cq2MqRyMzJnGzXz_WpfXPpcJk&s=1796373386&e=129600&f=76541356&srv=dwjdqozeoybz&i=0.4&sp=500&p1=dwjdqozeoybz&p2=dwjdqozeoybz&asn=45305
+
+#EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2026/11/7FMnlbVQ3aSCPQq4CW27xY5X22R-60x90.jpg.webp" group-title="BIOSKOP IPRIME", Stream of Terror (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sharer.link/
+https://seneng.store/v/driveid-208584-webrip-1080-terbit21-com-stream-of-terror-2026.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
@@ -319,7 +327,11 @@ https://pixeldrain.com/api/file/szRsLWWi?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg" group-title="IPRIME BIOSKOP INDO", The Furious-joe taslim-yayan (2026)
 https://pixeldrain.com/api/file/5a4ZwjGr?download
 
-#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="https://arringtonaccuracy.com/wp-content/uploads/2026/09/ikatan-darah-2026-152x228.jpg" group-title="IPRIME BIOSKOP INDO", Ikatan Darah (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://morencius.com/embed/t7vf8f0l9ygk
+https://morencius.com/stream/RgZ6pNAUaP4QorSHqY3yEw/hjkrhuihghfvu/1796416254/42870489/index-v1-a1.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
@@ -347,16 +359,15 @@ https://stream.playcdn.de/playlist/49313fc6065d840dc26c67de424f844f/1/0.m3u8?x=1
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/584325aceab1494a47f3c7a23d01bd73/1/0.m3u8?x=1
 
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-wild-sing-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", Wild Sing (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/c1fc7199577763459bf29e93971b1d91/2/480.m3u8?x=1
 
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=
-
-
-#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=
-
+#EXTVLCOPT:http-referrer=https://sharer.link/
+https://seneng.store/v/driveid-207754-webrip-1080-terbit21-com-colony-2026.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
