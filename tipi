@@ -11,7 +11,7 @@
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="INDONESIA IPTV 🇮🇩",SCRIPT DISUSUN & DIHIMPUN OLEH KA-EL.NET (INASA)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://x.com/
-https://video.twimg.com/amplify_video/2128739275034476544/pl/mqMOU64y-BCmqzb_.m3u8?tag=14
+#https://video.twimg.com/amplify_video/2128739275034476544/pl/mqMOU64y-BCmqzb_.m3u8?tag=14
 
 
 #EXTINF:-1 tvg-id="Moji.id@SD" group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moji.png",Moji
