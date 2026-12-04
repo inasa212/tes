@@ -10,9 +10,9 @@
 
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://x.com/
 EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="INDONESIA IPTV 🇮🇩",SCRIPT DISUSUN & DIHIMPUN OLEH KA-EL.NET (INASA)
-
-
-
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://x.com/
+https://video.twimg.com/amplify_video/2128739275034476544/pl/mqMOU64y-BCmqzb_.m3u8?tag=14
 
 
 #EXTINF:-1 tvg-id="Moji.id@SD" group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_moji.png",Moji
@@ -180,7 +180,7 @@ https://dsgtq5sngxkde.cloudfront.net/originals/index.m3u8
 ====================================BIOSKOP KAUMLOWO=======================================
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg" group-title="BIOSKOP IPRIME", 7 DOGS (2026)
-https://video-downloads.googleusercontent.com/ADGPM2nJHiEf2y_Cadz3C71_PgifkX0VrPI-BtdujUuT9H3p-Hp4n4gBFVL6oUiwgxDeYH6cmAoevwFRK1Gi27piZKM27rs4l8tfRpaFU-sbg3tc8lHx9IdpzlEgkLFkwT5QE6dZQ7rF7zAOlDwJEzOsszibrjPAO5RVSFheefublS0bum-x4GRxP00fmwsXOXtnuWbfUjV_3qpHlLt-PQRiyG-4JzlhdR4QyUNLgh8CXTqiR6yigVHodnhoqCPtFTjv4yIHEkv3xVN-P2FW37n3JGmRWYDXse1XiN-SrK6HJIviHzhTWFpm1C5GdAd3buECQuac9mKpDtNMPl61BluahXC_BvK00AD76tjuJX4s1YJDB0vJ3UcvuGg_TzsEtGbV4pXab5t7F1XZCQlapeqJEAvHyS6mp2BF6gInFaFBJueG8Wbvwn5HwKrdAogezyf3TwJGcJ_2BimUWBNtuA5nWaqFnsxp7MtLjaI5r2oxvWsulKdzdC4ua2PheJHjlq6WZlH7dwMAbJx0VoNYUUNeIzkTZicotdvTnkUQD_l972BLJmsBLG5F-E1OIATr2r1iiVXJe3FtQKnHEM8hRZ6mlUQmWGThr8OQ8l1e8iTrHR96Ad4iaHmJbxJXuYE-Y6zUAyFklzVp6Ev5BkD1rvdqp1djfyPJIk4Y9WBW_JjX5VNNRBES7Q_oKvls6STvO9F6R2K2KWLokpDcOziyLrA7sFkockRKvQUDSOhSbbgTNQkwgfNkmDdT6lOWGK6kEKZ2X17utlv3FuYJ8FYfI6d4AR5FC5b8ipm8AjAVR9pRuYVGOfb6KkFemlQcRhRhA4if2-OUdYfWONU93EkYy7Yy3r0IMv3d0XoZNQlvsWGyS_rqwEy8lalhiNORcWMQITMgsowr4DdCQtn9PmAvkCgpNfnPhFIM-xeroj_uUqUCYrdh7NASupkhE485ym4FJKK6BlhA6Gq7o7GI90vMTK9kvdhWciCPvW0c8KfGab3yzYksPdTGBKm353jigocpnqdGIOazdrU3eMNILkh9kdts3OIU_GRg0-jLuaJeCjXrwavBD0Lm3Q15oT_qWU3K1cyALJkeVuQAdflm5lbzgolAbL8Qo6yjIhFHMonxHMed8daqdcCGuzd9zTn42SOrJBbmA-y3r2Cuff8kJ7pPdqOeZrn8_WJzGRrEgJXT6YnEVUozizxfzT9hu0ycMPARsh_N0_e2evX2Zn7q6QWGRz9qUacPlwE6Rg
+https://pixeldrain.com/api/file/d9iYoKjv?download
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg" group-title="BIOSKOP IPRIME", The Mongoose (2026)
 2026https://pixeldrain.com/api/file/UpXG6U2H?download
@@ -206,7 +206,7 @@ https://pixeldrain.com/api/file/qCnz9YwE?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg" group-title="BIOSKOP IPRIME", Supergirl (2026)
 https://pixeldrain.com/api/file/Mdffp7rt?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg" group-title="BIOSKOP IPRIME", The Mandalorian and Grogu (2026)
-https://video-downloads.googleusercontent.com/ADGPM2lNXYQZCaxAfGsIli3uY3gt96iRBxTa1QRo8F_vOaDuyYimHXcHrsKcHtUCqOMke479rVob24LcDdTXQV2Viyb29eyUZrjp5wCc9U6XJLMsaIykUXI84R_L8ZLNQpfdqTzAPynnhrliouNX1uqKR-Isn_0LWLMwwL23eMtK9d7DlU_Wf_PBn1GxlO5z0q3tZvELt1VO0zyaqY11ycR9X0YD45pNwIatJkuvi2IUPSc8qxvzsHvilWHwiWCTXQY4ghqMqgbFGHMIJCIVAVhB5-A4Rx_-9fEqtBowf7K8E3rJ8VyVQBq7i6LH3X4u_jfKNhwtK5OcoPOwW14F091-XwVNQGIU0egV38ZNyAyNjPZyWRmDzL4xpNNEa9OuhnCITyHVZvvv7GY7Pq3tBa6q01dvEok_ySEY0W8CA2UYDHwbTpq2AZis966EYsThDuHBMdjpWH7d_WT4yDVahuHAsb4JVFXFrEdnzzhKro9OI7pSuUuTN1o7uac5NmOtgNHIiYoVWJpY-pXlF8z0mCn7-h8QTIMAN5Ff46N8_rM-zomdDaETZe_PPw2ntUROkEtSQtMdAIG4mf7u1ysvb5VJuijbf7sTVXwx9e9nXsagSQLNKPF-1AsyjBDQpBzkY7bOberarLXPv0rZecvCgq9-uElmPIvHzKmhNq2iTGmAlZPZbxQCgjqSU_vFi9IdaQT9YlgBXVzITNtnD--peTzH8ERX_NWIg12hh_QT0iEI5LYWfuff0kr_Bg_s31XaTH3jWrVFGI3FIFvorUZn2f036nsjkHkrBHHngFMdL47DeFBy3NsI9iCNP9rwtZ6rSQzTUSHMn9Fta7n51Ikfa2aSrfVrrpjW7celIyV1FP3pKDWO6-EQxANFWQk_ncF16IljadKkm7vFSsx7c2z1K0B4U2vgbLn7eZclaRtlfCyvbvDI0VGPQLCSapjkxDm-AehJHFQl4Ey2EFb-p0hCUpwhn0yaCt4-ENpGaNCBjMyy4AfPNVY_xJFo3IBOeLFj1GFJRuMHs6iglzKc8Sah4WxM6uRJ_c11rPDRAthUXD6X06WeYsS3cJy_v5iPqxkTA9wZDhJM0XSG5UqoQdoBxvvKFhcDsVEwHnRzQPC7lS4WGGB0AilfUaAIgSV9UAsTSwmLA0StqDRsCIZ-v0LECYg4GNcquQ9iV3TpMxRgx-1I4vLRJ6VtdCCS1oc3GpMeia4i6dv0zGuj-Drd-qRty_miT_Mhp79pUA
+https://stream.playcdn.de/playlist/323cd14c0b86660b4cd011214b04890c/2/480.m3u8?x=1
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg" group-title="BIOSKOP IPRIME", The Punisher- One Last Kill (2026)
 https://pixeldrain.com/api/file/4fJJXX46?download
@@ -214,11 +214,9 @@ https://pixeldrain.com/api/file/4fJJXX46?download
 https://pixeldrain.com/api/file/RQBMcW7q?download
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/ccxdepKqORLwccbzvO4eAGkN0IC.jpg" group-title="BIOSKOP IPRIME", Street Fighter (2026)
-https://video-downloads.googleusercontent.com/ADGPM2lYkjO1U9BHaSYW9XHwxUzG6WMlxIwpyldYLOsLJAuZlSqd2UTOduHyAhqk9Jjl6owMLA9hv07IdWygf8K4B4wb8ME8X1JGyZEtemJ27Z-od_mvIo0V7oGiToXVYEo5UCwIqgGsJHQiHomj_Cscf0cofxfjsp6w9osGRcyXZT_UxtGFkFwrur-IlMKlW2EuT4O0Wiw9vc2WnIoUBf7EyjULLWs_JKcWhiD4V54zeWOIXVIEMxCYqahNVpxauxu1ae69XwhBUSi4HNHcSZGnmVKRb3EjNemjpnh3V4dZsbxLvfND48BqZMHWxTOuMHwgYebwm2qJtusqIjJgNtbAz3OSZ99uAeDKpTP7TrS-ELPXZMtVhJGSHTIOlcxiUsxUNQPJIis6zUaYp6VJz1GwYKUVtfk1Qodiew5jXlQE5KUQjCEkBRJ7X4KnD50jXORTLSNKyouML5BuOI4qKIAmwPXquyTAGQE71ZRfd_RZOk7hTxi6DYfU_NAIBSWYgx8ka2ppsUq5K9lTRczjKYV8uoLHLFnwGEyc2qDS0vs04llukY3AQWtn-jxOZGXUgA7qXFhwhVamF0RM46UaMv0Sxb5lAxI7OH5qFiwvbw9twcjBEnl4q3QuqwsEHmc-OTXQWgmwqUAviw4t2UZwXvj9RE3BtPLubGNrqDj8CHDiAaBIiyPiQSYZT7fJmaon8EuZ2TnPHwSdrmWUYV8VnUll1jHBTAgQ-nos_qvT8hCRwOfgSwuyJwIx3X0j2S5nzhxPrzAO2cYJ8lNKu4UoNUszdqTSQruexdogFWRu27gs4M7eiiluGVr5IN2Eruw-CQx_rAzmEvX1Jm7B0M3v9mrXwuxnKudbVITkL1TRTOqFyxE24Dc-KfsCFVLK7F8OTgMLUCs7HCY4YL9fj212ngcpdeel6Vwv4KRn95wKxzqSLQmNW3NaDax-qQBdbsBeHSagfO-nmYF_qO9NRqvCRzgLnCKXcvAfW6SrI3X9iypb8vLccS-eDAD3uUw8Uu5cirQoQaqclAI26TFjWKEYCg1WKeQ7F-DVM8RsubXD2hR84U2hzhR0GOb2c5aNZhoYsxzOPZmdEPy9FOf0aSJsq5HJk0-iUTbBoP9XM4c-o5IsOxVyZA-WCdmaTWx6kz1qpnsc1J8RnVwlrppb3Quw8YMN5ir5SHj3m-RVJj-xcugNUMTR9mJzbjU2fCDnYFB_chydWSNS3kUUbqH7k61uMSK2GwoEXskPxQ
-
+https://pixeldrain.com/api/file/Az3Jq1Pj?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/4MknQ6878zU7751HFr3TNPPsW1S.jpg" group-title="BIOSKOP IPRIME", The Swallow (2026)
-https://video-downloads.googleusercontent.com/ADGPM2kHBMDULbZ8bTl04-QcZkOZqq2XC0DhLbD6jG0km5NypaVwDVWdusr8tCVLPIGzA-vJkg2UlWOms7Q-JCXlMMBB8hUGHAb0QUfOiGBP10Sj0iMu3rXXLBxfXMElGuHvT5wfCgesiRqpKLy7UVVi9Q-t9_y7SzTct34kU73dw3Uuhj0qpFm25ZvEPNRMAOSr6kst_xHDf-rkLLPXJjnrqbD6KNqE8Ih6m5qF6SfY5NsgLQYc3r85DmYWRBJoIQRVSISpLweYVvcLc9O5KFEH9Afum6HEKr1BWCqRhTF8LwsaG72_-x2nbA8H8gpTmdr0QHN4M6KRDZboVfclbg0xqkrswOhmH5g29dVPaFmD57v66CBK-t82AQThJMfxuXyhX9goR3JopIrHAkUKPSRibn5hrT3OMGYCoeddoCB-eGU6YKnZwcvXMfvx0xvOBXF2LuxdCCHr-ziwRYXiBVjSMh1EyHODkaMzuqttSFyTTsjISm0mZ8WhkhcxSOehedbDFoNiXz7bJJt9I07TwwLPzaWE53yO_f8OANbl0Bp0tvHXYkcOaCkUVjwPR4nemK4r0QK8YOvmc0wHs8BKh3zSZuTNIeMKgW2jiNQxVFvj3fEcAVTnD2rwkMgHHVwa4u6g-gg_2x1omn6RX7O3CSJiHfvsOU_MipA1NVOCLL9xiF9VNme79Zs0sluOrIMHPLTBrVOEDubgT4gaZmmCfoaghvnvgbvy8p8ECpvmqMR8sLIAiXEsHZYufamQPpjz9GwAPRogEf2O-f1evYdgNlXEuZgomwM428D4pJjQuMbJgrsd5hw5Q_--cWfO_BZuX0NTx73szhknCJOkR5kp_Mzr1QCc4As397MNnRlXvWhBNr49Fz1vV6htG1qyPo4vtQP0L3dMWbPkW16T9KYR2yZVbUlsr7FwVo4Rx3mxWtBc_Ho8SauTrvCtQZ4Rsi5kEHX_zPmOt1JvWKArFcl8qRcVWps7VdUeTGvxnb-7MjcagrWoBdGGiHUpN2WJJnmH8qpnoEsdCVNjzNXd8xB07iRSo613OaV0ct62wzF_ojV950z0BOQUgnqJOH2_PSOsQfPRt2g1cs7E4gz8f-cO-LWUgO_CWy33N42Im9wSNgsPfcimqfCXnDNF_-JadWj5ykBQgsWUMa8SGcLi027ZYRhdMbtfn55yLYHzTpvpvjSfCoRODIVlvu7JwUx8ihHPtVgbrDO09eLylgAMbsw8bBq4lbqa6uE28u5Tz34VeyiNaAL7fBQUQUCavJ03FNC2FnE8U9BsgvjjMG8gKygnHVKfEJVgUQzcDUFLV7-tCtavbvcY4MBA4fGtzfZFnS4N0lgubED4605p9QcFudv1LEchLXM-pPfnlM8_jky0dJd81Bo4SaFjEVKc92LBao0RhXOuG-pvfHiJ_MlpMck0lKkHo9TF-lnNzBW1qWMebPz9FthEfqK2IYRymHqEExjBR7L6D56gyjfZ
-
+https://pixeldrain.com/api/file/iUuHdaxT?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/1ApfSA8JTqeha3GTFEY8syV4auq.jpg" group-title="BIOSKOP IPRIME", Heart of the Beast (2026)
 https://pixeldrain.com/api/file/ZfhXSaiM?download
 
@@ -230,7 +228,9 @@ https://pixeldrain.com/api/file/R9BP5SgK?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/wVnSiYL4MqN7utunt8ZdAcegje8.jpg" group-title="BIOSKOP IPRIME", The Night Driver (2026)
 https://pixeldrain.com/api/file/8kLk6BBo?download
 
-#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-way-warrior-kid-2026-lk21.jpg.webp" group-title="BIOSKOP IPRIME", Way of the Warrior Kid (2026)
+https://drive.usercontent.google.com/download?id=1NAhQ2eLsA8eOjtAefz9wC-vuPtIJtV0H&export=download&authuser=0&confirm=t&uuid=86d2959f-1d04-4ecf-bc1e-2045a97f4ed2&at=AMrWOn1XmWVNzpGEuLi_lIE7-qoF%3A1796362190401
+
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
@@ -269,13 +269,10 @@ https://pixeldrain.com/api/file/xopkr56F?download
 https://pixeldrain.com/api/file/mPFGiJn7?download
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg" group-title="IPRIME BIOSKOP INDO", the-ghost-and-the-gun-2026
-https://video-downloads.googleusercontent.com/ADGPM2mWLt8AKJ0gYyqOL7zB60VsSY08rmsrFpY86f3ezuM1yTRh-6TmwHdFcSSBisaWBko-8UzLFSa9xYJ2KgO4uBnmgVpyfZcuVxnUZGc_QmCY9GAPvPrJqsXyZs7iMDQEdsamqTHro5yFrf4_Dhk3XhxuVT9cFwvtlENzfXHh-WfjeMwSXZXUWNutwkTNfCfvNmsNST4xQScWLApttcWZ3DhkowjBMlZ2SlqmAZE7_UBp7Ov6XGy_9WRDkeWQjsZ5eeWdS5qxx2q4Y3W6FmQI6Jb7dscTwrwV-7fFe2ARqbE6f5AyBxm_GvNxNcCgT7dNtukui9DrxgNQ0nXpgI2ZFApbOexUSUHF_8BgUihTlghtYaSkyADw0JCJXca9WUYP6VetAfG4BlV2xt9JUkFSb224QBgcp2h0QeOEAjkt3-FMSRTYqZn-vYS7Z-bL0FaaYTvOb4jeB3-W_YkW0wbgTgC7dDT0oX_o5OCzhjQqDG0IqT86h4mVspkSUPclAOr6joUUX22y9ge3DH7p2s-GnZXhiG_2qDBfkGe7hFymvRGY_Vj8t9n8liYTKCcq3OrnGZiJSgpH5v0f3tC8o0uD_gCpMNnrQBgftrXOOrIelb7SOCgFDO-24AtaI_Yg9C_6LvDQNkePFZHDBucusqJsk4UABjgBhNmrahwOlpzQ0DBjuCOBrpaXyhD7yPRZHV-zYX2NBtEZpyTYtaLUAkNWgHh_eqtu2LhVX3mTb5YslpejpUbE-yNOUbfrlqrIbswnuIjyKc39ivdXUq7UYX_dt2zGlrhJ0TBu5sCSXODjJZ_qk7L8n9M7X_YXvbCzPVbaGmehG2hC0kBye_lgnAQNMQN-cGbmVKmkUvt7XYVHerPye7MHzdAzOYm8EjtvDojfeV80UnI71YBsocqy1hnTVn5ts5ubH5FF2q0GBHshuF5y_VwSxVXGMRcSzeycgUL2RA1zzVl-oOt8nGagsAL_H4G7f4knu_HdtWMy6W0KGa0ak88Rkfje_bnmQjwuMh6wpO8sPwnpMpFqEfGXbRGzSvMarvw90vSCerbQN-dRMucML5_toCayBFc_ww-RDQ1EYD_uGXG1SNFXE9pCw9Hgfr2jkMVZga2ldB7zmLqWAdEF7L-iaCoO8uxZUE9Q3hLLtoBYIaMXCYcZR6sQUqYXc9MymjWx7f9K72LZi__LdqjL4k2-8EXnbp6fw_M2zupXZ26_dJEGZJDd0EN0MZLxvpeXeglZuprHvYJCW3eusfMYVw09cfnTgJjUmSTEmublCKWTvTafVLLSItuD72XLxwbtbRvHWTC3EIqZP3eQenUAtOwdfELrgyDviFy3-u4txRSyl6WaRilt9PSLqlmmVu15lH6qsQ39-ZFzvc-Ev5tjRQ5k2VXVQBY7BbiFbhMxSc1G_pRCDqj0rdUUBDcOnda87gzi3ecsgH-7zhIYslfYlR-eKkzalNIZUWCsviDjf9RSn0XAFS73avbr1AEkyqhBt7cHOw
+https://pixeldrain.com/api/file/qB1HTGe3?download
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/sAepBid10sCZFU3SOaEmwll48S3.jpg" group-title="IPRIME BIOSKOP INDO", children-of-heaven-2026
 https://pixeldrain.com/api/file/b1L4xLUm?download
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg" group-title="IPRIME BIOSKOP INDO", Serangan Balik -never-surrender-2026
-https://video-downloads.googleusercontent.com/ADGPM2le64p4-o-btM1mLC_bGj6__mK_M-IHCUVp-gIp-EPgVhyMcyIPCApxNmwY0hw3H_f6y9RM224Kpp-62cBXmOTHeqHldka1iKgQpvJTaUSJzKr5qoEukIdr6R9zZsRjoaLF8-2-gmp4g43yskNBlgna4PqzN3hYdmCXzPKiGwyxVCzT59WLkUP-ZH6WR89p4Qz_a_oM_xd7iXoex86NNGtRz_TTrGUQISIt2wTFo5IFtdVlGKcf55dymEn_cIYOJElaDxzqU1ZsMoTSsJRy4-d74Hhz1jH0ViFFDB_EjCJMEvOspKvSRY9VpWNk4Zco2eCNITPiH5Zwcd7gawKtxAbvnfpXWXYOFePy3cxsVFgmdB48AsWsVT2im_6sD4HymMwOqfOzXsJb1UzvaoIVTMYwgKekZJBO4r-PM5E4cCJcGbCJGxncgnbRJcAxsDDeJDjP0rZuaL0eY6gLU0HP3Zs1qK1Pjjf7bZhvgt4ZmooEJwiogTYXEH0Tb-_UCMbq_QN_LirMIpyvGf_N6QIzGVXWbFgjW73Hdnp0JL2JK2nRYxM4VPM8Odks4QTRQfYO9CSoF8RNQMvNPBt3b9UMc8Nx6tfNN23WLGXQJIukkRIx8yTMxmAH9165mKypb2NaLaaobX8JmyvHK6wS91VVLTYynqsXWsXuQcyAviPtLiyUeaR9_WxrYdyCKcZvSP4vnhzZINsaN2NOoMuJvGnru-bO3_r4Mbp_LwaFw4r6xbQBdGzVzVtZZ__PexRMkWRcaPs3MCXCqgMv7ylUzF7NGOthuZXb8zVavyQIrh4FOX-NCIB2FKF9cWfbdNl1SQOH1S5Ko3TxAnyQqXr72T_doT2UpLqK8uWQwDRzrkZQcq3yQZcYLr0k7tch-WMOwZrnRgwD9K1Sc_QSWvyycM8yIeQp6Ib9EUCPsNr9uH74hdx3UUnVWelq07VM8JoV6dM0G07rqRhi8MMeDoFJJm5ve2unrRlhmQTlqHf87rx7CtwysSaEc17w8eaJu0UaF1QUONuCE7fGEeu3AmpFCdg9LnSHzh7_ankgKjdguMpBTSXsW3Ruw8McAnraSQOiL1y7VhEPV3uU9gVrYT6Wjop4L4B9AJlSsdONXs5z6qd2Qox_vZVDLYz821UGQNo9KrMAvALdezXllCni5FsAcZpuP1dxJLsxIH6PwgGwtoytiSbRi-qST4U0ZrHyqjoOorGyY2yWMhu291r8Ce5eePO556GAsvzy_w
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg" group-title="IPRIME BIOSKOP INDO", Serangan Balik (2026)
 https://pixeldrain.com/api/file/nKBAA97E?download
@@ -327,6 +324,69 @@ https://pixeldrain.com/api/file/5a4ZwjGr?download
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+
+
+======================================================================
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-intern-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", The Intern (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/83521076bbb4ee65b3a7d0b54548d3f8/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-hope-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", Hope (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/1eb80792413054fec1e3158fbe19a27a/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-ultimate-duo-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", The Ultimate Duo (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/49313fc6065d840dc26c67de424f844f/1/0.m3u8?x=1
+
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-always-lalisa-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", Always Lalisa (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/584325aceab1494a47f3c7a23d01bd73/1/0.m3u8?x=1
+
+
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+
+
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+
+
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+
+
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+
+
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+
+
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+
+
+#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=
+
+
+
+
+
 
 
 
