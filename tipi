@@ -17,6 +17,14 @@
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://vidsemar.pages.dev/terraluna3/205.mpd
+https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+
+#EXTINF:-1 tvg-id="SCTV" tvg-name="SCTV HD" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sctv.png" group-title="INDONESIA IPTV 🇮🇩",SCTV HD
+#EXTVLCOPT:http-referrer=https://www.vidio.com/
+#EXTVLCOPT:http-origin=https://www.vidio.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+http://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
 
 #EXTINF:-1 tvg-id="METROTV" tvg-name="Metro TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/metrotv5.png" group-title="INDONESIA IPTV 🇮🇩",Metro TV
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -196,6 +204,69 @@ https://dsgtq5sngxkde.cloudfront.net/tvnmovies/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/originals/index.m3u8
+
+========================================================================
+
+#EXTINF:-1 tvg-id="Sportstars.id" tvg-name="Sportstars 1" tvg-logo="https://mimipipi22.github.io/logo/sports/sportstars.jpg" group-title="SPORTS",SPORTSTARS (V+)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/S5kClAk.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 1
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar1.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rQsnQpm.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 2
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar2.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GibgpKE.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 3
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar3.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3PMXV5Y.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 4
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar4.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/K1HjohX.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 5
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar5.m3u8
+
+#EXTINF:-1 tvg-id="3047" tvg-name="beIN Sports 1 HD QA" tvg-logo="http://epg.one/img/3047.png" group-title="SPORTS",beIN Sports 1 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar1.m3u8
+#EXTINF:-1 tvg-id="3048" tvg-name="beIN Sports 3 HD QA" tvg-logo="http://epg.one/img/3048.png" group-title="SPORTS",beIN Sports 3 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar3.m3u8
+#EXTINF:-1 tvg-id="3049" tvg-name="beIN Sports 4 HD QA" tvg-logo="http://epg.one/img/3049.png" group-title="SPORTS",beIN Sports 4 HD QA
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar4.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GrQmJYs.jpeg" tvg-id="itzplay.id" group-title="SPORTS", beIN Sports Xtra Ã± USA / En EspaÃ±ol
+https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7m1lLKh.jpeg" tvg-id="itzplay.id" group-title="SPORTS", beIN Sports Xtra USA
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="9274" tvg-name="Arena Sport 1 HD RS" tvg-logo="http://epg.one/img/9274.png" group-title="SPORTS",Arena Sport 1 HD RS
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasport1.m3u8
+#EXTINF:-1 tvg-id="4564" tvg-name="Arena Sport 2 FHD HR" tvg-logo="http://epg.one/img/4564.png" group-title="SPORTS",Arena Sport 2 FHD HR
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasport2.m3u8
+#EXTINF:-1 tvg-id="9275" tvg-name="Arena Sport 3 HD RS" tvg-logo="http://epg.one/img/9275.png" group-title="SPORTS",Arena Sport 3 HD RS
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasport3.m3u8
+
+#EXTINF:-1 tvg-id="9271" tvg-name="Arena Premium 1 HD RS" tvg-logo="http://epg.one/img/9271.png" group-title="SPORTS",Arena Premium 1 HD RS
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasportpremium1.m3u8
+#EXTINF:-1 tvg-id="9272" tvg-name="Arena Premium 2 HD RS" tvg-logo="http://epg.one/img/9272.png" group-title="SPORTS",Arena Premium 2 HD RS
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasportpremium2.m3u8
+#EXTINF:-1 tvg-id="9273" tvg-name="Arena Premium 3 HD RS" tvg-logo="http://epg.one/img/9273.png" group-title="SPORTS",Arena Premium 3 HD RS
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasportpremium3.m3u8
+#EXTINF:-1 tvg-id="9269" tvg-name="Arena Esport HD RS" tvg-logo="http://epg.one/img/9269.png" group-title="SPORTS",Arena Esport HD RS
+http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/31597/index.m3u8
+#EXTINF:-1 tvg-id="9270" tvg-name="Arena Fight HD RS" tvg-logo="http://epg.one/img/9270.png" group-title="SPORTS",Arena Fight HD RS
+http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/31598/index.m3u8
+
+#EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/70/Astro_Football_(Oct_2024).png/revision/latest/scale-to-width-down/250?cb=20241121183458",Astro Football
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro1.m3u8
+#EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro3.m3u8
+#EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro4.m3u8
+#EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD 2
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro5.m3u8
+
+
+
 
 
 ====================================BIOSKOP KAUMLOWO=======================================
@@ -386,20 +457,15 @@ https://stream.playcdn.de/playlist/584325aceab1494a47f3c7a23d01bd73/1/0.m3u8?x=1
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/c1fc7199577763459bf29e93971b1d91/2/480.m3u8?x=1
 
-#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sharer.link/
-https://seneng.store/v/driveid-207754-webrip-1080-terbit21-com-colony-2026.m3u8
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/lURzEaGQFQM7bHyDnsiB1zDgvOG.jpg" group-title="IPRIME BIOSKOP KOREA", the-eyes-2026
+https://pixeldrain.com/api/file/WLjNQsd8?download
 
-#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=
-
-
-#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/dq812w78I0UnE7ELLiiDZJ8mawX.jpg" group-title="IPRIME BIOSKOP KOREA", ok-madam-bon-voyage-2026
+https://pixeldrain.com/api/file/XoTz3BZN?download
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME BIOSKOP KOREA",train-to-busan-2016
+https://pixeldrain.com/api/file/KVkDjqVy?download
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME BIOSKOP KOREA", Peninsula-2020
+https://pixeldrain.com/api/file/ZNcjC7sY?download
 
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP KOREA",
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -413,19 +479,46 @@ https://seneng.store/v/driveid-207754-webrip-1080-terbit21-com-colony-2026.m3u8
 
 =========================================================
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME BIOSKOP JAPAN", The Samurai and the Prisoner (2026)
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/1GWVlPM1v6k84LsmDkfDzLlGf0O.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", The Samurai and the Prisoner (2026)
 https://pixeldrain.com/api/file/tnhnEbYd?download
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/06/film-rurouni-kenshin-2012.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin (2012)
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/669ab1ff0550f3f4b324e3a32fa01258/4/480.m3u8?x=1
 
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/05/film-rurouni-kenshin-kyoto-inferno-2014.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin-Kyoto Inferno (2014)
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/d5ae7fea428b03cddc996cdda8eea578/3/480.m3u8?x=1
 
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2015/12/film-ruroni-kenshin-densetsu-no-saigo-hen-2014.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin- The Legend Ends (2014)
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/c1e4652faa967005f005728af5d5417e/5/480.m3u8?x=1
 
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2021/06/film-rurouni-kenshin-final-chapter-part-i-the-final-rurani-kenshin-sai-shasha-the-final-2021-lk21.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin- Final Chapter Part I - The Final (2021)
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/e3ca73605009b6da79f0e07196ab92b6/3/480.m3u8?x=1
 
+#EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2021/07/film-rurouni-kenshin-final-chapter-part-ii-the-begining-2021-lk21.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin- Final Chapter Part II - The Begining (2021)
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://stream.playcdn.de/playlist/7131174736fd44ea4e15a3b6ef3fac51/5/480.m3u8?x=1
 
-
-
-
-
-
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/sBUU5SEbmZv3vPAqxvT4IeESyGu.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", the-origin-of-ultraman-2026
+https://pixeldrain.com/api/file/jMhxKHNM?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/msmLx7Ryecohorr3S1NHp64CJxJ.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", nemuri-kyoshiro-2026
+https://pixeldrain.com/api/file/PzK45GFB?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/ivsJigetkc9ziOc6j0FenDilrRA.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", fight-against-evil-3-2026
+https://pixeldrain.com/api/file/4C64hkGW?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/fXaeBcrFg3mSIZ8Fptm9N6K1yvZ.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", gamer-girls-2026-WEB-DL.mp4
+https://pixeldrain.com/api/file/CTzPrXdp?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/tRt0W9FlVZLKkbHSUiGDYA2Fegp.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", new-group-2026
+https://pixeldrain.com/api/file/FJQp1Gvx?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/8Q3G7ZWfHiNI3fdx0qZnnQ07GW0.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", sakamoto-days-2026
+https://pixeldrain.com/api/file/6x6D1gxU?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/3pVhnHsXTy5pNlPa5HLBrBKBdTb.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", be-yourself-2026
+https://pixeldrain.com/api/file/My2p6S95?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/1lkVoZZiZ6LIKCEeCojblCf8eYP.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", ninja-wars-blackfox-vs-shoguns-ninja-2026
+https://pixeldrain.com/api/file/4vQqsEQH?download
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/ouhhgPjL4oUABNR93KIm1f7haGe.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", out-of-the-past-2026
+https://pixeldrain.com/api/file/i8K53FBR?download
 
 
 =======================================================
