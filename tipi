@@ -265,6 +265,23 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro4.m3u8
 #EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD 2
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro5.m3u8
 
+#EXTINF:-1 tvg-id="F1Formula1" tvg-name="F1 Formula 1" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/f1.png" group-title="SPORTS",F1 Formula 1
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/f1.m3u8
+#EXTINF:-1 tvg-id="MotoCross1" tvg-name="MotoCross 1" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motorcros.png" group-title="SPORTS",MotoCross 1
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motorcros1.m3u8
+#EXTINF:-1 tvg-id="MotoCross2" tvg-name="MotoCross 2" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motorcros.png" group-title="SPORTS",MotoCross 2
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motorcros2.m3u8
+#EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision" tvg-logo="https://pic.dens.tv/tv_183x174/Motorvision+_new%20logo183x174@3x.jpg" group-title="SPORTS",Motorvision
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h09/index.m3u8
+
+#EXTINF:-1 tvg-id="SPOTVMLYSIA" tvg-name="SPOTV (MLYSIA)" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS",SPOTV (MLYSIA)
+http://tv-premium-pro.com/live/wezqqszfr2/i7481xvrdf/1163886.m3u8
+#EXTINF:-1 tvg-id="SPOTV22" tvg-name="SPOTV 2 (2)" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS",SPOTV 2 (2)
+http://tv-premium-pro.com/wezqqszfr2/i7481xvrdf/1163884
+#EXTINF:-1 tvg-id="SPOTV2MLYSIA" tvg-name="SPOTV 2 (MLYSIA)" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS",SPOTV 2 (MLYSIA)
+http://tv-premium-pro.com/live/wezqqszfr2/i7481xvrdf/1163884.m3u8
+
 
 
 
@@ -333,11 +350,38 @@ https://drrh37sqosrl.premilkyway.com/hls2/01/15308/pt29gyg877f4_n/index-v1-a1.m3
 #EXTVLCOPT:http-referrer=https://sharer.link/
 https://seneng.store/v/driveid-208584-webrip-1080-terbit21-com-stream-of-terror-2026.m3u8
 
+#EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2023/05/1E5baAaEse26fej7uHcjOgEE2t2-60x90.jpg.webp" group-title="BIOSKOP IPRIME", Fast X (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sharer.link/
+https://seneng.store/v/driveid-166962-bluray-1080-terbit21-com-fast-x-2023.m3u8
+
+#EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2026/11/uW5YMPxJUzT9bkafrCKHXjPTCoQ-128x190.jpg.webp" group-title="BIOSKOP IPRIME", Beware Boiúna (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sharer.link/
+https://seneng.store/v/driveid-208409-webrip-1080-terbit21-com-beware-boiuna-2026.m3u8
+
+#EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2026/10/jlP8XDjZN89GrpM3je5Uf8Grqx8-128x190.jpg.webp" group-title="BIOSKOP IPRIME", The Fix (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sharer.link/
+https://seneng.store/v/driveid-208335-webrip-1080-terbit21-com-the-fix-2026.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
+
+#EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
 
 =============================
 
