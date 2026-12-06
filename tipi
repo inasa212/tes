@@ -652,18 +652,20 @@ https://cctv-dishub.tangerangkab.go.id/storage/video/01jsrctg4pc3xdf5vkjjg4pcfd/
 #EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv?page=3
 https://cctv-dishub.tangerangkab.go.id/storage/video/01jsrdvkp3ssgqrtemf8kn8gv6/01jsrdvkp3ssgqrtemf8kn8gv6.m3u8?t=1796389296127
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Simpang Legok 2
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Jl. Pemda Tigaraksa 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-#EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv?page=3
+#EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
+https://cctv-dishub.tangerangkab.go.id/storage/video/01jzvpwyqcs2g5kk9rc1s37e4y/01jzvpwyqcs2g5kk9rc1s37e4y.m3u8
 
-
-#EXTINF:-1 group-title="IPRIME CCTV KAB.TANGERANG" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", 
+#EXTINF:-1 group-title="IPRIME CCTV KAB.TANGERANG" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl.Pemda Tigaraksa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-#EXTVLCOPT:http-referrer=
+#EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
+https://cctv-dishub.tangerangkab.go.id/storage/video/01jzvpeyhgex8qb9j5h2dct3a7/01jzvpeyhgex8qb9j5h2dct3a7.m3u8
 
-
-
-
+#EXTINF:-1 group-title="IPRIME CCTV KAB.TANGERANG" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Simpang Legok 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
+https://cctv-dishub.tangerangkab.go.id/storage/video/01jsre3pj905zcym25730bhw5q/01jsre3pj905zcym25730bhw5q.m3u8
 
 
 
