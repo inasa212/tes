@@ -207,84 +207,39 @@ https://dsgtq5sngxkde.cloudfront.net/originals/index.m3u8
 
 ========================================================================
 
-#EXTINF:-1 tvg-id="Sportstars.id" tvg-name="Sportstars 1" tvg-logo="https://mimipipi22.github.io/logo/sports/sportstars.jpg" group-title="SPORTS",SPORTSTARS (V+)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/ss1/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/S5kClAk.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 1
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar1.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rQsnQpm.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 2
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar2.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GibgpKE.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 3
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar3.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/3PMXV5Y.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 4
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar4.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/K1HjohX.jpeg" tvg-id="itzplay.id" group-title="SPORTS",beIN Sports Arabia 5
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar5.m3u8
-
-#EXTINF:-1 tvg-id="3047" tvg-name="beIN Sports 1 HD QA" tvg-logo="http://epg.one/img/3047.png" group-title="SPORTS",beIN Sports 1 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar1.m3u8
-#EXTINF:-1 tvg-id="3048" tvg-name="beIN Sports 3 HD QA" tvg-logo="http://epg.one/img/3048.png" group-title="SPORTS",beIN Sports 3 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar3.m3u8
-#EXTINF:-1 tvg-id="3049" tvg-name="beIN Sports 4 HD QA" tvg-logo="http://epg.one/img/3049.png" group-title="SPORTS",beIN Sports 4 HD QA
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/beinar4.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GrQmJYs.jpeg" tvg-id="itzplay.id" group-title="SPORTS", beIN Sports Xtra Ã± USA / En EspaÃ±ol
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7m1lLKh.jpeg" tvg-id="itzplay.id" group-title="SPORTS", beIN Sports Xtra USA
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="9274" tvg-name="Arena Sport 1 HD RS" tvg-logo="http://epg.one/img/9274.png" group-title="SPORTS",Arena Sport 1 HD RS
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasport1.m3u8
-#EXTINF:-1 tvg-id="4564" tvg-name="Arena Sport 2 FHD HR" tvg-logo="http://epg.one/img/4564.png" group-title="SPORTS",Arena Sport 2 FHD HR
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasport2.m3u8
-#EXTINF:-1 tvg-id="9275" tvg-name="Arena Sport 3 HD RS" tvg-logo="http://epg.one/img/9275.png" group-title="SPORTS",Arena Sport 3 HD RS
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasport3.m3u8
-
-#EXTINF:-1 tvg-id="9271" tvg-name="Arena Premium 1 HD RS" tvg-logo="http://epg.one/img/9271.png" group-title="SPORTS",Arena Premium 1 HD RS
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasportpremium1.m3u8
-#EXTINF:-1 tvg-id="9272" tvg-name="Arena Premium 2 HD RS" tvg-logo="http://epg.one/img/9272.png" group-title="SPORTS",Arena Premium 2 HD RS
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasportpremium2.m3u8
-#EXTINF:-1 tvg-id="9273" tvg-name="Arena Premium 3 HD RS" tvg-logo="http://epg.one/img/9273.png" group-title="SPORTS",Arena Premium 3 HD RS
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/arenasportpremium3.m3u8
-#EXTINF:-1 tvg-id="9269" tvg-name="Arena Esport HD RS" tvg-logo="http://epg.one/img/9269.png" group-title="SPORTS",Arena Esport HD RS
-http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/31597/index.m3u8
-#EXTINF:-1 tvg-id="9270" tvg-name="Arena Fight HD RS" tvg-logo="http://epg.one/img/9270.png" group-title="SPORTS",Arena Fight HD RS
-http://88b9da48.kazmazpaz.ru/iptv/BQETB7GS453AKA/31598/index.m3u8
-
 #EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/70/Astro_Football_(Oct_2024).png/revision/latest/scale-to-width-down/250?cb=20241121183458",Astro Football
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro1.m3u8
-#EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro3.m3u8
-#EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro4.m3u8
 #EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD 2
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro5.m3u8
 
+#EXTINF:-1 tvg-id="MotoGP" tvg-name="Moto GP" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motogp.png" group-title="SPORTS",Moto GP
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd
+
+#EXTINF:-1 tvg-id="MOTOGP2" tvg-name="MOTOGP+2" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motogp.png" group-title="SPORTS",MOTOGP+2
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motogp.m3u8
+
 #EXTINF:-1 tvg-id="F1Formula1" tvg-name="F1 Formula 1" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/f1.png" group-title="SPORTS",F1 Formula 1
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/f1.m3u8
-#EXTINF:-1 tvg-id="MotoCross1" tvg-name="MotoCross 1" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motorcros.png" group-title="SPORTS",MotoCross 1
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motorcros1.m3u8
-#EXTINF:-1 tvg-id="MotoCross2" tvg-name="MotoCross 2" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motorcros.png" group-title="SPORTS",MotoCross 2
-https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motorcros2.m3u8
+
 #EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision" tvg-logo="https://pic.dens.tv/tv_183x174/Motorvision+_new%20logo183x174@3x.jpg" group-title="SPORTS",Motorvision
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h09/index.m3u8
 
-#EXTINF:-1 tvg-id="SPOTVMLYSIA" tvg-name="SPOTV (MLYSIA)" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS",SPOTV (MLYSIA)
-http://tv-premium-pro.com/live/wezqqszfr2/i7481xvrdf/1163886.m3u8
-#EXTINF:-1 tvg-id="SPOTV22" tvg-name="SPOTV 2 (2)" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS",SPOTV 2 (2)
-http://tv-premium-pro.com/wezqqszfr2/i7481xvrdf/1163884
-#EXTINF:-1 tvg-id="SPOTV2MLYSIA" tvg-name="SPOTV 2 (MLYSIA)" tvg-logo="https://i.ibb.co.com/z7Qjj4R/ASTROTV-shareext-Group.png" group-title="SPORTS",SPOTV 2 (MLYSIA)
-http://tv-premium-pro.com/live/wezqqszfr2/i7481xvrdf/1163884.m3u8
+#EXTINF:-1 tvg-id="TVRISport.id" tvg-name="Fox Racing" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/foxsp.png" group-title="SPORTS",Fox Racing
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/foxsp1.m3u8
 
+#EXTINF:-1 tvg-id="TNTSports1.uk" tvg-name="TNT Sports 1 HD [UK]" tvg-logo="http://tvfor.pro/img/images/Chanels/tnt_sports_1.png" group-title="SPORTS",TNT Sports 1 HD [UK]
+#EXTVLCOPT:http-user-agent=http-user-agent=Lavf/56.15.102
+http://ronaldo.tvfor.pro/Z6V9d48eGz/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
 
-
-
+#EXTINF:0 group-title="SPORTS" tvg-id="6501" tvg-logo="http://epg.one/img/6501.png" tvg-rec="0",DAZN 1 HD 
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn.m3u8
+#EXTINF:0 group-title="SPORTS" tvg-id="6501" tvg-logo="http://epg.one/img/6502.png" tvg-rec="0",DAZN 2 HD 
+https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn2.m3u8
 
 ====================================BIOSKOP KAUMLOWO=======================================
 
