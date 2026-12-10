@@ -424,7 +424,9 @@ https://pixeldrain.com/api/file/5a4ZwjGr?download
 #EXTVLCOPT:http-referrer=https://morencius.com/embed/t7vf8f0l9ygk
 https://morencius.com/stream/RgZ6pNAUaP4QorSHqY3yEw/hjkrhuihghfvu/1796416254/42870489/index-v1-a1.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg" group-title="IPRIME BIOSKOP INDO", cek-khodam-2026
+https://pixeldrain.com/api/file/h9UfGgcA?download
+
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 #EXTINF:-1 tvg-logo="" group-title="IPRIME BIOSKOP INDO",
 
