@@ -19,12 +19,14 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 https://vidsemar.pages.dev/terraluna3/205.mpd
 https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="SCTV" tvg-name="SCTV HD" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/sctv.png" group-title="INDONESIA IPTV 🇮🇩",SCTV HD
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 http://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="METROTV" tvg-name="Metro TV" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/metrotv5.png" group-title="INDONESIA IPTV 🇮🇩",Metro TV
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -156,17 +158,21 @@ https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/whs4030/Logo/refs/heads/main/MqTv.png" group-title="INDONESIA IPTV 🇮🇩", MQTV
 https://wahyu1ptv.pages.dev/MQTV-HD.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="" group-title="INDONESIA IPTV 🇮🇩" ,TV 10 HD
 https://video1.earthcam.com/myearthcam/641f889a7774a38d5fc93dc76c4aeded.flv/playlist.m3u8
- 
+ https://files.catbox.moe/vgsgw0.mp4
+
 #EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/vJPneCu.png?v=1.0.0.1" group-title="INDONESIA IPTV 🇮🇩" ,TV9 HD
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="LoveNature.ca@SD" group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_lovenature.png",Love Nature
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/lovenature/index.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="DensKnowledge.id@SD" group-title="INDONESIA IPTV 🇮🇩" tvg-logo="https://pic.dens.tv/tv_183x174/1701335366_square.jpg",Dens Knowledge
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -211,6 +217,7 @@ https://dsgtq5sngxkde.cloudfront.net/originals/index.m3u8
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro1.m3u8
 #EXTINF:0 group-title="SPORTS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4e/Astro_Premier_%282D%29.png/revision/latest?cb=20240923165535",Astro Premier Leagua HD 2
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro5.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="MotoGP" tvg-name="Moto GP" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motogp.png" group-title="SPORTS",Moto GP
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -218,28 +225,36 @@ https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/astro5.m3u8
 #KODIPROP:inputstream.adaptive.license_key=e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="MOTOGP2" tvg-name="MOTOGP+2" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/motogp.png" group-title="SPORTS",MOTOGP+2
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/motogp.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="F1Formula1" tvg-name="F1 Formula 1" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/f1.png" group-title="SPORTS",F1 Formula 1
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/f1.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision" tvg-logo="https://pic.dens.tv/tv_183x174/Motorvision+_new%20logo183x174@3x.jpg" group-title="SPORTS",Motorvision
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h09/index.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="TVRISport.id" tvg-name="Fox Racing" tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/foxsp.png" group-title="SPORTS",Fox Racing
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/foxsp1.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="TNTSports1.uk" tvg-name="TNT Sports 1 HD [UK]" tvg-logo="http://tvfor.pro/img/images/Chanels/tnt_sports_1.png" group-title="SPORTS",TNT Sports 1 HD [UK]
 #EXTVLCOPT:http-user-agent=http-user-agent=Lavf/56.15.102
 http://ronaldo.tvfor.pro/Z6V9d48eGz/tht6v98456np1k198n81n2t8?|User-Agent=http-user-agent=Lavf/56.15.102
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:0 group-title="SPORTS" tvg-id="6501" tvg-logo="http://epg.one/img/6501.png" tvg-rec="0",DAZN 1 HD 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 #EXTINF:0 group-title="SPORTS" tvg-id="6501" tvg-logo="http://epg.one/img/6502.png" tvg-rec="0",DAZN 2 HD 
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/dazn2.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 ====================================BIOSKOP KAUMLOWO=======================================
 
@@ -269,8 +284,10 @@ https://pixeldrain.com/api/file/3UyA1Nu7?download
 https://pixeldrain.com/api/file/qCnz9YwE?download
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg" group-title="BIOSKOP IPRIME", Supergirl (2026)
 https://pixeldrain.com/api/file/Mdffp7rt?download
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg" group-title="BIOSKOP IPRIME", The Mandalorian and Grogu (2026)
 https://stream.playcdn.de/playlist/323cd14c0b86660b4cd011214b04890c/2/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg" group-title="BIOSKOP IPRIME", The Punisher- One Last Kill (2026)
 https://pixeldrain.com/api/file/4fJJXX46?download
@@ -299,27 +316,31 @@ https://drive.usercontent.google.com/download?id=1NAhQ2eLsA8eOjtAefz9wC-vuPtIJtV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=
 https://drrh37sqosrl.premilkyway.com/hls2/01/15308/pt29gyg877f4_n/index-v1-a1.m3u8?t=vp-n3fw2htMCOLK4X9Cq2MqRyMzJnGzXz_WpfXPpcJk&s=1796373386&e=129600&f=76541356&srv=dwjdqozeoybz&i=0.4&sp=500&p1=dwjdqozeoybz&p2=dwjdqozeoybz&asn=45305
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2026/11/7FMnlbVQ3aSCPQq4CW27xY5X22R-60x90.jpg.webp" group-title="BIOSKOP IPRIME", Stream of Terror (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sharer.link/
 https://seneng.store/v/driveid-208584-webrip-1080-terbit21-com-stream-of-terror-2026.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2023/05/1E5baAaEse26fej7uHcjOgEE2t2-60x90.jpg.webp" group-title="BIOSKOP IPRIME", Fast X (2023)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sharer.link/
 https://seneng.store/v/driveid-166962-bluray-1080-terbit21-com-fast-x-2023.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2026/11/uW5YMPxJUzT9bkafrCKHXjPTCoQ-128x190.jpg.webp" group-title="BIOSKOP IPRIME", Beware Boiúna (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sharer.link/
 https://seneng.store/v/driveid-208409-webrip-1080-terbit21-com-beware-boiuna-2026.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://i2.wp.com/terbit21.com/wp-content/uploads/2026/10/jlP8XDjZN89GrpM3je5Uf8Grqx8-128x190.jpg.webp" group-title="BIOSKOP IPRIME", The Fix (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sharer.link/
 https://seneng.store/v/driveid-208335-webrip-1080-terbit21-com-the-fix-2026.m3u8
-
+https://files.catbox.moe/vgsgw0.mp4
 
 
 #EXTINF:-1 tvg-logo="" group-title="BIOSKOP IPRIME", 
@@ -423,6 +444,7 @@ https://pixeldrain.com/api/file/5a4ZwjGr?download
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://morencius.com/embed/t7vf8f0l9ygk
 https://morencius.com/stream/RgZ6pNAUaP4QorSHqY3yEw/hjkrhuihghfvu/1796416254/42870489/index-v1-a1.m3u8
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg" group-title="IPRIME BIOSKOP INDO", cek-khodam-2026
 https://pixeldrain.com/api/file/h9UfGgcA?download
@@ -437,26 +459,31 @@ https://pixeldrain.com/api/file/h9UfGgcA?download
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/83521076bbb4ee65b3a7d0b54548d3f8/1/0.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/10/film-hope-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", Hope (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/1eb80792413054fec1e3158fbe19a27a/1/0.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/09/film-ultimate-duo-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", The Ultimate Duo (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/49313fc6065d840dc26c67de424f844f/1/0.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/11/film-always-lalisa-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", Always Lalisa (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/584325aceab1494a47f3c7a23d01bd73/1/0.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2026/08/film-wild-sing-2026-lk21.jpg.webp" group-title="IPRIME BIOSKOP KOREA", Wild Sing (2026)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/c1fc7199577763459bf29e93971b1d91/2/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/lURzEaGQFQM7bHyDnsiB1zDgvOG.jpg" group-title="IPRIME BIOSKOP KOREA", the-eyes-2026
 https://pixeldrain.com/api/file/WLjNQsd8?download
@@ -485,22 +512,27 @@ https://pixeldrain.com/api/file/tnhnEbYd?download
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/06/film-rurouni-kenshin-2012.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin (2012)
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/669ab1ff0550f3f4b324e3a32fa01258/4/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2016/05/film-rurouni-kenshin-kyoto-inferno-2014.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin-Kyoto Inferno (2014)
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/d5ae7fea428b03cddc996cdda8eea578/3/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2015/12/film-ruroni-kenshin-densetsu-no-saigo-hen-2014.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin- The Legend Ends (2014)
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/c1e4652faa967005f005728af5d5417e/5/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2021/06/film-rurouni-kenshin-final-chapter-part-i-the-final-rurani-kenshin-sai-shasha-the-final-2021-lk21.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin- Final Chapter Part I - The Final (2021)
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/e3ca73605009b6da79f0e07196ab92b6/3/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://poster.assetsy.de/wp-content/uploads/2021/07/film-rurouni-kenshin-final-chapter-part-ii-the-begining-2021-lk21.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", Rurouni Kenshin- Final Chapter Part II - The Begining (2021)
 #EXTVLCOPT:http-referrer=https://playcdn.de/
 https://stream.playcdn.de/playlist/7131174736fd44ea4e15a3b6ef3fac51/5/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w342/sBUU5SEbmZv3vPAqxvT4IeESyGu.jpg" group-title="IPRIME BIOSKOP JAPAN|CHINESE", the-origin-of-ultraman-2026
 https://pixeldrain.com/api/file/jMhxKHNM?download
