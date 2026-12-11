@@ -8,8 +8,7 @@
 
 ========= Indonesia========
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="INDONESIA IPTV 🇮🇩",SCRIPT DISUSUN & DIHIMPUN OLEH KA-EL.NET (INASA)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="INDONESIA IPTV 🇮🇩", SCRIPT DISUSUN & DIHIMPUN OLEH KA-EL.NET (INASA)
 https://files.catbox.moe/vgsgw0.mp4
 
 #EXTINF:-1 tvg-id="Indosiar" tvg-name="Indosiar SD" tvg-logo="https://www.visionplus.id/images/repository/068/569068-LOGO-m.png" group-title="INDONESIA IPTV 🇮🇩",Indosiar
