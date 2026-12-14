@@ -606,9 +606,10 @@ https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5
 #EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
 https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5d44f2/01jsnyfnzqgp8ey0jpz4hec4xa/01jsnyfnzqgp8ey0jpz4hec4xa.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Kedaton 1 tes
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Kedaton 1 tess
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
+#EXTVLCOPT:tanda_pengunjung=1797263567.7e0b25152dffd29475e027899797d4433c9139bc49da56af117e084cf884a008
 https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5d44f2/01jsnyfnzs6e5818bdsed2jppp/01jsnyfnzs6e5818bdsed2jppp.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Mas
@@ -719,146 +720,146 @@ https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5
 ===========================CCTV MALANG==========================
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Tlogomas Arah Barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/764851199443964636246450.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Tlogomas Arah rUMIT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/963661947392775741127849.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Tlogomas Arah Barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/572534477246123479166921.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl Tlogomas Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/180731272173025410229793.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Pertigaan Tunggulmas
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/097779292771471341955457.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jembatan TunggulMas
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/522539750301519499247770.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Tlogomas Arah Barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/318197263503692449077822.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Tlogomas Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/704720868465795037095760.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Gajayana Arah Utara (Sardo)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/455597782591873967365987.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl MT Haryono Arah Barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/446907421280943044413749.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg",  Jl. MT. Haryono Arah Barat 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/373865942595202639251772.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Panjaitan Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/673512185163543498056968.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Soekarno Hatta Arah Utara
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/003687850006099691498995.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Soekarno Hatta Arah Utara 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/490076087057536757601215.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Soekarno Hatta Arah Selatan
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/490076087057536757601215.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Soekarno Hatta Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/184398221253246434285173.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Soekarno Hatta Arah Selatan
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/889793263483161081015834.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Borobudur Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/807179387709306202506877.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Kedawung Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/032716732487147302736608.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Kalpataru Arah Barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/553368650971977610920123.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Cengger Ayam Arah Utara
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/289833992881029327755836.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Sarangan Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/997694327434970434059156.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Sarangan Arah Barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/608341519678952535574036.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg",  Jl. Letjend Sutoyo Arah Utara
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/274808309434970115761531.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", JL. Veteran Arah Timur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/636589114401733445781917.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Bendungan Sutami Arah
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/386132036661026320418844.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", Jl. Sigura-Gura Arah Barat
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 https://cctv.malangkota.go.id/cctv-stream/streams/967823448439028638648911.m3u8
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 
 #EXTINF:-1 group-title="IPRIME CCTV MALANG LOWOKWARU" tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg", 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.malangkota.go.id/sebaran-cctv
 
 
