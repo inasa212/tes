@@ -606,10 +606,9 @@ https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5
 #EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
 https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5d44f2/01jsnyfnzqgp8ey0jpz4hec4xa/01jsnyfnzqgp8ey0jpz4hec4xa.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Kedaton 1 tess
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Kedaton 1 tess11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
-#EXTVLCOPT:tanda_pengunjung=1797263567.7e0b25152dffd29475e027899797d4433c9139bc49da56af117e084cf884a008
+#EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/
 https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5d44f2/01jsnyfnzs6e5818bdsed2jppp/01jsnyfnzs6e5818bdsed2jppp.m3u8
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Mas
