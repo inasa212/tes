@@ -606,11 +606,13 @@ https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5
 #EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/cctv
 https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5d44f2/01jsnyfnzqgp8ey0jpz4hec4xa/01jsnyfnzqgp8ey0jpz4hec4xa.m3u8
 
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Kedaton 1 tes cookies
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv-dishub.tangerangkab.go.id/
-#EXTVLCOPT:http-cookie=1797265549.30ec12697eb6c6c4dcc9baee5bdc78d21331b26cf157a8082b802f7918e451af
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Kedaton 1 tes
+#EXTHTTP:{"User-Agent":"http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","Referer":"https://cctv-dishub.tangerangkab.go.id/cctv","Cookie":"1797265549.30ec12697eb6c6c4dcc9baee5bdc78d21331b26cf157a8082b802f7918e451af"}
 https://cctv-dishub.tangerangkab.go.id/storage/video/76c5676b7339909be9de84578d5d44f2/01jsnyfnzs6e5818bdsed2jppp/01jsnyfnzs6e5818bdsed2jppp.m3u8
+
+
+
+
 
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2128552912372817920/jm-16cmw.jpg" group-title="IPRIME CCTV KAB.TANGERANG", Cikupa Mas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
